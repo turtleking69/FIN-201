@@ -1,0 +1,265 @@
+FIN 201 -- TEST 2 -- FALL 2026 -- ANSWER KEY
+
+1. Which one of the following types of risk is measured by the standard deviation of an individual stock’s returns?
+A. Systematic risk only
+B. Total risk
+C. Market risk only
+D. Idiosyncratic risk only
+
+Explanation: Standard deviation captures the overall variability of a stock’s returns. It therefore measures total risk. Systematic and firm-specific risk are components of total risk.
+
+2. A stock has a beta of 1.40. The risk-free rate is 3.5% and the market risk premium is 6.0%. What is the stock’s required return according to CAPM?
+A. 7.0%
+B. 9.5%
+C. 11.9%
+D. 12.4%
+
+Explanation: CAPM = 3.5% + 1.40(6.0%) = 3.5% + 8.4% = 11.9%.
+
+3. Which of the following is an example of systematic risk?
+A. A strike by employees of a company
+B. The loss of a patent by a company
+C. A recession that reduces sales across many industries
+D. The unexpected resignation of a company’s CEO
+
+Explanation: A recession can affect many companies and securities at the same time. It is therefore systematic, or market, risk.
+
+4. Two stocks have standard deviations of 18% and 22%. They are equally weighted and are perfectly positively correlated (correlation = 1.0). What is the standard deviation of the two-stock portfolio?
+A. 20.0%, the weighted average of the two standard deviations
+B. Less than 20.0%, because combining two stocks always reduces risk
+C. 0%, because the two stocks offset each other
+D. 40.0%, the sum of the two standard deviations
+
+Explanation: With perfect positive correlation, there is no diversification benefit, so the portfolio standard deviation equals the weighted average: 0.50(18%) + 0.50(22%) = 20.0%. Risk is reduced only when the correlation is less than 1.0.
+
+5. According to the CAPM, why are investors compensated only for systematic risk and not for firm-specific risk?
+A. Systematic risk is measured by standard deviation, while firm-specific risk is measured by beta
+B. Firm-specific risk is always larger than systematic risk
+C. Investors prefer firm-specific risk to systematic risk
+D. Firm-specific risk can be eliminated through diversification, but systematic risk cannot
+
+Explanation: Investors can eliminate firm-specific (idiosyncratic) risk at little cost by holding a diversified portfolio, so the market does not reward them for bearing it. Systematic risk affects all securities and cannot be diversified away, so it is the only risk that earns a premium. Beta measures systematic risk; standard deviation measures total risk.
+
+6. A stock currently sells for $40.00. You expect it to pay a $1.20 dividend and to sell for $44.00 one year from now. The stock’s beta is 1.30, the risk-free rate is 3%, and the market risk premium is 7%. Based on the Security Market Line (i.e., the CAPM), the stock is:
+A. Undervalued, because its expected return of 13.0% is above its required return of 12.1%
+B. Overvalued, because its expected return of 13.0% is above its required return of 12.1%
+C. Undervalued, because its expected return of 10.0% is below its required return of 12.1%
+D. Overvalued, because its expected return of 10.0% is below its required return of 12.1%
+
+Explanation: Expected return = ($44.00 − $40.00 + $1.20) / $40.00 = $5.20 / $40.00 = 13.0%. Required return = 3% + 1.30(7%) = 3% + 9.1% = 12.1%. Because the expected return is above the required return, the stock plots above the SML and is undervalued.
+Use the following information to answer Questions 7 and 8.
+An investment has the following possible annual returns:
+
+Economic Condition | Probability | Return
+Strong growth | 0.20 | 16%
+Normal growth | 0.50 | 10%
+Recession | 0.30 | 2%
+
+
+7. What is the expected return on the investment?
+A. 8.0%
+B. 8.8%
+C. 9.6%
+D. 10.0%
+
+Explanation: Expected return = .20(16%) + .50(10%) + .30(2%) = 3.20% + 5.00% + 0.60% = 8.80%.
+
+8. What is the approximate standard deviation of the investment’s returns? For this question, assume the expected return is 6% (note: this is NOT the correct answer to question 7)
+A. 4.2%
+B. 4.6%
+C. 5.0%
+D. 5.7%
+
+Explanation: Using the expected return of 6%: variance = .20(16 − 6)² + .50(10 − 6)² + .30(2 − 6)² = 20 + 8 + 4.8 = 32.8. Standard deviation = √32.8 = 5.73%, or about 5.7%.
+
+9. Why is the after-tax cost of debt lower than the before-tax cost of debt?
+A. Interest payments create a tax shield for the firm
+B. Bondholders do not receive interest payments
+C. Dividends are deductible but interest is not
+D. Debt does not require a return to investors
+
+Explanation: Interest expense is generally tax deductible for a company/corporation. The resulting tax reduction is called the interest tax shield. Dividends are not treated the same way.
+
+10. A firm expects to pay a dividend of $2.40 next year, and dividends are expected to grow at 5% per year indefinitely. The stock currently sells for $40.00. If the firm issues new common stock, flotation costs will be 6% of the price. What is the cost of new common equity?
+A. 6.4%
+B. 10.6%
+C. 11.0%
+D. 11.4%
+
+Explanation: Net proceeds = $40.00(1 − .06) = $37.60. From the GGM, we get the cost of new common equity = $2.40 / $37.60 + 5% = 6.38% + 5.0% = 11.38%, or about 11.4%. Next year’s dividend is given, so it is not grown again.
+
+11. A firm’s WACC is 10%. It is evaluating a project that is much riskier than its existing operations. If the firm uses its WACC as the discount rate for this project, it will most likely:
+A. Value the project correctly, because the WACC applies to all of the firm’s projects
+B. Undervalue the project, because the discount rate is too high
+C. Overvalue the project, because the discount rate is too low for the project’s risk
+D. Have no effect, because the discount rate does not affect project value
+
+Explanation: The WACC reflects the risk of the firm’s existing (average-risk) operations. A riskier project should be discounted at a higher rate. Using the lower firm-wide WACC overstates the project’s value and can lead the firm to accept a project that does not earn enough for its risk.
+
+12. A company’s target capital structure is 40% debt and 60% common equity. The before-tax cost of debt is 8%, the cost of equity is 14%, and the tax rate is 30%. What is the firm’s WACC?
+A. 8.24%
+B. 10.64%
+C. 11.60%
+D. 12.80%
+
+Explanation: After-tax debt cost = 8%(1 − .30) = 5.6%. WACC = .40(5.6%) + .60(14%) = 2.24% + 8.40% = 10.64%.
+
+13. A company can issue new preferred stock for $24 per share. The annual dividend is $2.16, and flotation costs are $1.20 per share. What is the cost of new preferred stock?
+A. 8.3%
+B. 9.5%
+C. 10.0%
+D. 11.1%
+
+Explanation: Net proceeds = $24.00 − $1.20 = $22.80. Cost of new preferred stock = $2.16 / $22.80 = 9.47%, or about 9.5%.
+
+14. A firm’s stock is selling for $50.00. It just paid a dividend of $2.00, and dividends are expected to grow at 5% indefinitely. What is the cost of retained earnings (i.e., internally generated equity) using the Gordon Growth Model?
+A. 4.0%
+B. 5.0%
+C. 9.0%
+D. 9.2%
+
+Explanation: First calculate next year’s dividend: D1 = $2.00(1.05) = $2.10. Cost of equity = $2.10/$50 + 5% = 4.2% + 5.0% = 9.2%.
+Use the following information to answer Questions 15–17.
+Harbor Manufacturing has $1.8 million of debt, $300,000 of preferred stock, and $900,000 of common equity. The firm’s marginal tax rate is 30%. Its newly issued bonds have a face value of $1,000, a 9% annual coupon paid semiannually, and 10 years to maturity. The bonds currently sell for $1,050. Preferred stock sells for $20 per share and pays an annual dividend of $1.60. Harbor’s beta is 1.20, the risk-free rate is 4%, and the market risk premium is 6%. Ignore flotation costs.
+
+15. What is the approximate before-tax cost of Harbor’s debt?
+A. 4.1%
+B. 8.3%
+C. 8.7%
+D. 9.0%
+
+Explanation: The bond pays $45 every six months and has 20 six-month periods. BA II Plus: 2nd CLR TVM; N = 20; PV = −1050; PMT = 45; FV = 1000; CPT I/Y. The periodic yield is about 4.13%. Because the periods are semiannual, annualized cost = 4.13% × 2 = 8.26%, or about 8.3%.
+
+16. What is Harbor’s cost of common equity using CAPM?
+A. 9.2%
+B. 10.0%
+C. 11.2%
+D. 12.4%
+
+Explanation: CAPM = 4% + 1.20(6%) = 4% + 7.2% = 11.2%.
+
+17. For this question only, assume Harbor’s before-tax cost of debt is 7.0% and its cost of common equity is 14.0%. What is Harbor Manufacturing’s WACC?
+A. 6.8%
+B. 7.3%
+C. 7.9%
+D. 8.6%
+
+Explanation: Total capital = $1.8m + $0.3m + $0.9m = $3.0m. Weights are debt 60%, preferred 10%, and common 30%. After-tax debt cost = 7%(1 − .30) = 4.9%. Preferred cost = $1.60/$20 = 8.0%. Common cost = 14% (given). WACC = .60(4.9%) + .10(8.0%) + .30(14%) = 2.94% + .80% + 4.2% = 7.94%, or about 7.9%.
+
+18. Which asset is generally the most difficult to value using a replacement-cost approach?
+A. Inventory
+B. Land
+C. Office computers
+D. A patent
+
+Explanation: A patent is an intangible asset. Its replacement cost is difficult to observe or estimate reliably.
+
+19. Why might a privately owned company sell for less than a similar publicly traded company?
+A. Private companies always earn lower profits
+B. Private company shares are less liquid
+C. Public companies have no business risk
+D. Private companies cannot pay dividends
+
+Explanation: Shares in a private company are harder to sell because there is no public stock market where investors can readily buy and sell them. Buyers may therefore pay less for ownership in a private company.
+
+20. In a constant-growth FCFF valuation, holding everything else constant, what happens to the estimated value of the firm if its WACC increases?
+A. It decreases, because future cash flows are discounted at a higher rate
+B. It increases, because investors require a higher return
+C. It does not change, because FCFF is not affected by the WACC
+D. It increases, because the difference between the WACC and the growth rate becomes larger
+
+Explanation: Firm value = FCFF1 / (WACC − g). A higher WACC increases the denominator, so the present value of future cash flows falls. A higher required return means investors are willing to pay less today for the same cash flows.
+
+21. A company had FCFF of $12.0 million last year, is expected to grow at 4% indefinitely, and has a WACC of 9%. It has market-value debt of $40 million and 5 million shares outstanding. What is the estimated price per share (round your answer to the nearest $1)?
+A. $40
+B. $42
+C. $48
+D. $50
+
+Explanation: FCFF1 = $12.0m(1.04) = $12.48m. Enterprise value = $12.48m/(.09 − .04) = $249.60m. Equity value = $249.60m − $40.00m = $209.60m. Price/share = $209.60m / 5m = $41.92.
+Use the following information to answer Questions 22 and 23.
+Northstar has FCFF of $10.0 billion in the most recent year. FCFF is expected to grow by 20% in Year 1, 15% in Year 2, and 10% in Year 3. After Year 3, FCFF is expected to grow at 4% indefinitely. Northstar’s WACC is 9% and its cost of equity is 12%. The market value of debt is $50 billion and 2.5 billion shares are outstanding.
+
+22. What is the estimated value of the firm (enterprise value) for Northstar?
+A. $203.0 billion
+B. $250.0 billion
+C. $278.2 billion
+D. $315.7 billion
+
+Explanation: FCFF1 = 10.0(1.20) = 12.00; FCFF2 = 12.00(1.15) = 13.80; FCFF3 = 13.80(1.10) = 15.18. FCFF4 = 15.18(1.04) = 15.7872. Terminal value at end of Year 3 = 15.7872/(.09 − .04) = $315.744b. Enterprise value = 12/1.09 + 13.8/1.09² + (15.18 + 315.744)/1.09³ = approximately $278.16b.
+
+23. For this question only, assume Northstar’s firm value (enterprise value) is $260.0 billion. What is the estimated price per share of Northstar’s common stock?
+A. $20.00
+B. $64.00
+C. $84.00
+D. $104.00
+
+Explanation: Using the given value of the firm: equity value = $260.0b − $50.0b = $210.0b. Price/share = $210.0b / 2.5b = $84.00.
+
+24. A comparable company has a P/E ratio of 18.5. A smaller company being valued has earnings of $6.0 million. Using the comparable-company approach and ignoring any valuation adjustments, what is the estimated value of the smaller company?
+A. $111 million
+B. $24 million
+C. $18.5 million
+D. $324 million
+
+Explanation: Comparable-company value = P/E × earnings = 18.5 × $6.0m = $111m.
+
+25. Wow! I’m tired. Just count this question as:
+A. Right
+B. Wrong
+C. Wrong
+D. Wrong
+
+Explanation: A is the best choice
+
+ANSWER LIST
+
+1. B
+
+2. C
+
+3. C
+
+4. A
+
+5. D
+
+6. A
+
+7. B
+
+8. D
+
+9. A
+
+10. D
+
+11. C
+
+12. B
+
+13. B
+
+14. D
+
+15. B
+
+16. C
+
+17. C
+
+18. D
+
+19. B
+
+20. A
+
+21. B
+
+22. C
+
+23. C
+
+24. A
+
+25. A (any)

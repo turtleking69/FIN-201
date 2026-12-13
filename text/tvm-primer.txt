@@ -1,0 +1,210 @@
+Page 1
+
+Time Value of Money Primer
+Table of Contents
+1. Input Variables and Signs   p. 2 Describes how to determine whether you should make each variable negative or positive
+2. Compounding Periods   p. 3 Explains how to adjust input and output variables with various compounding periods
+a. Input Variables   p. 3
+b. Output Variable   p. 4
+3. Ordinary Annuity vs. Annuity Due   p. 5 Walks through the difference between ordinary annuities and annuities due
+4. Is Perpetuity “Begin” or “End”?   p. 7 Explains the basic assumption of perpetuity and some adjustments when needed
+5. The Beast: Deferred Annuity   p. 8 Describes different types of deferred annuities
+a. Deferred Annuity with End Mode   p. 8
+b. Deferred Annuity with Begin Mode   p. 9
+c. Deferred Annuity with Forever Payments   p. 10
+6. Effective Yield   p. 14 Helps gain a greater understanding of effective yields
+
+
+Page 2
+
+Time Value of Money Primer When you apply Time Value of Money to find the present value, the future value, the rate, the number of periods, or the payment per period, there are a few things that may be confusing or perhaps even frustrating. This primer was made to help you understand the mechanics of TVM to alleviate the aforementioned confusion or frustration.
+
+1. Input variables and signs While sitting in the TVM lecture, you heard that the present value and future value have to have a different sign – if the present value is negative, then the future value has to be positive or vice versa. You may have wondered when the present value should be positive and when it should be negative. For lump sums, it really doesn’t matter, as long as you keep it straight in your head. One straightforward convention is to imagine yourself as the investor. When you input values, you can think of whether the cash is flowing out of your hands or flowing into your hands. For example, if you are depositing money in an investment account, then the cash is flowing out of your hands; thus you would put a negative sign. Alternatively, if you are taking a loan then you are receiving cash; thus you would put a positive sign. Let’s apply this logic with two examples:
+
+Example 1.1: Arnold just received a tax return of $10,000 and he is thinking of investing all of the tax return today into an account that gives him an average annual return of 8%. If he wants $500,000 by the time he pulls the money out, how many years does he have to keep the $10,000 in the account?
+
+Solution 1.1: First of all, what is the value you are looking for? You want the number of years which is N in your calculator. Let’s draw a time line: How many years? Now, you want to input the other 4 variables to find the 5th. He is investing $10,000 today, which is the cash outflow from his hands. So, you will put NEGATIVE 10,000 in PV. I is 8%, and then FV is POSITIVE 500,000 since he will receive that amount in the future. Of course, there is no annuity (no payment) so your PMT is 0. Plug these numbers into your calculator, you should get 50.8 years.
+
+[Timeline note added for text readers] Today, invest $10,000. At year N, receive $500,000. No payments occur in between.
+
+
+Page 3
+
+Example 1.2: Your parents lend you $10,000 today, so that you can get an apartment and settle down to start a new job. Your parents told you that you would need to make annual payments over the next three years to payback the $10,000. They mentioned that they will charge a 5% interest rate as well so you don’t feel guilty taking the loan – what great parents. Given the information, what will your annual payments be in order to pay your parents back?
+
+Solution 1.2: Again, first you want to identify what you are looking for. In this case, you are looking for your annual payment, which is the PMT in your calculator. In the cash flow timeline, it looks like this: Since you borrow $10,000 from your parents today, which is a cash inflow to you, you input POSITIVE $10,000 as your PV. You will pay it back over the next three years; thus your N is 3 with I (interest) of 5%. Your FV should be 0 since you pay it back in 3 years. The PMT comes out to be -$3,672.09 so your annual payment is $3,672.09.
+
+2. Compounding Period Paying attention to the compounding period when you solve TVM problems is critical. If you do not adjust for the compounding period, you will miss the problems. The only variables affected by the compounding period are I, N and possibly PMT (depending on how the payments are given). The following discussion is broken into two subtopics (i.e., input variables and an output variable).
+
+a. Input Variables First of all, in our class, always leave P/Y and C/Y set to 1. Other teachers or classes may tell you to change these, but for our class, do not, or the following instructions won’t work. Oftentimes (not all the time), discount rates are given in annual percentages. When you input the discount rate into your calculator, you have to divide the rate by the number of compounding periods per year. For example, if the discount rate is 12% with semi-annual compounding, your I should be 12%/2 = 6%; if it is quarterly compounding, then your I should be 12%/4 = 3%; and if monthly, then your I is 12%/12 = 1%.
+
+[Timeline note added for text readers] Today, borrow $10,000. Pay $3,672.09 at the end of years 1, 2 and 3.
+
+
+Page 4
+
+If you adjust the I in your calculator, then you have to adjust N to have the same “unit” (e.g., months, quarters, etc.). Let’s say you are putting some money in an account for 10 years. If the account has monthly compounding, then you should have N = 10 X 12 = 120 months. If it compounds quarterly, then N = 10 X 4 = 40 quarters. Finally if it compounds semi-annually, then N = 10 X 2 = 20 semi-annual periods. As mentioned, PMT may be affected by compounding periods. The only thing you need to check is if the payment has the same “units” as I and N.
+
+In other words, if the rate has monthly compounding, then make sure that your PMT is a monthly payment as well.
+
+b. Output Variable Now, let’s talk about if you are looking for either I or N on your calculator. When we talked about these two variables as inputs, we made sure both I and N had the same units (e.g., monthly/quarterly/semi-annually) to account for the compounding effects. In order to find how many years N equals or what the annual interest rate is, you will do the opposite of what you did for the input variables. When you find I on your calculator with N being multiplied by the number of compounding periods, the I you find is not the annual rate. If it is monthly compounding, then I is a monthly rate; if quarterly compounding, then I is a quarterly rate; if semi-annually compounding, then I is a semi-annual rate. Therefore, you have to multiply I by 2, 4, or 12, respectively for semi-annual, quarterly, or monthly compounding to annualize your I. Now when you find N with I divided by the number of compounding periods, the N you find is the number of years multiplied by the number of compounding periods per year. For example, if you put the monthly rate in your I, then the N you find is the number of months. Thus you have to divide N by the number of compounding periods per year to find the length of tie in years. For example, say you calculate N = 120. If you have monthly compounding, then 120/12 = 10 years; quarterly is 120/4 = 30 years; and semi-annual is 120/2 = 60 years. Does this mean the questions on the exams always ask you “how many years?” The answer is NO. Read the question carefully so you answer with the right units.
+
+The bottom line is pay attention to what the questions is asking and what information is given. Here are some examples:
+
+Example 2.1: Arnold decides to put $1,000 a month into an account that gives him an annual rate of 8%. If he keeps depositing money every month to achieve his goal of saving $1,000,000, how many years will it take?
+
+Solution 2.1: As always, ask yourself what are you looking for? In this case, you are looking for the number of years, which will be N in your calculator. You put negative 1,000 in PMT since it
+
+
+Page 5
+
+is your monthly deposit, which is a cash outflow from your hands. Your I is NOT 8% (because it is an annual rate); because it is a monthly deposit, we assume that it will be compounded monthly. So your I = 8%/12 = 0.6667%. FV is 1,000,000 and PV is 0. When you solve for N, you should get 306.55 which is the number of MONTHS. Since the question is asking for number of YEARS, you take 306.5496/12 = 25.55 years.
+
+Example 2.2: You just started your new job and you made a goal to save $500 a month for the next 40 years until you retire. You will put the entire monthly deposit into an account that gives you a 12% annual return. After 40 years, how much will you have?
+
+Solution 2.2: Ask yourself what are you looking for in this problem? You are looking for how much you can pull out of the account after 40 years, which is FV on your calculator. 500 is your monthly deposit, so input negative 500 for PMT. Your N = 40 X 12 = 480 months, I = 12%/12 = 1%, and PV = 0. Then solve for FV, which equals $5,882,386.
+
+3. Ordinary Annuity vs. Annuity Due One of the questions often asked by students is, “How can I know if I should use End or Begin Mode?” With an ordinary annuity, the payment starts one period after “today” while the first payment of an annuity due starts “today”. Here is the visual representation of the difference between an ordinary annuity and an annuity due. The key is to pay attention to when the payment starts. Here are a few examples.
+
+[Timeline note added for text readers] For N payments, an ordinary annuity pays at times 1 through N. An annuity due pays at times 0 through N − 1.
+
+
+Page 6
+
+Example 3.1: Arnold just purchased a house and took a $200,000 mortgage at 3.6%. He will make a monthly payment starting at the end of the month. If his mortgage is for 15 years, then what is his monthly payment?
+
+Solution 3.1: In the problem, it says that he will start paying at the end of the month. So that means you should use the end mode.
+
+Now which of the 5 variables are you looking for? You are looking for the monthly payment, which is PMT on your calculator. Arnold financed a total of $200,000 which means he took a loan. Thus PV is positive 200,000. The mortgage rate is 3.6% (normally shown as an annual rate), so I is 3.6%/12 = 0.3%. N is 15 X 12 = 180 months. Again, your payment is monthly, so you want to make N and I monthly. FV is 0 since he should have paid the loan back in 15 years. The answer will be $1,439.61.
+
+Example 3.2: Arnold just purchased a house with a $200,000 mortgage at 3.6%. He will make a monthly payment starting today. If his mortgage is for 15 years, then what is his monthly payment?
+
+Solution 3.2: In the problem, it says that he will start paying today. So this means you should use the begin mode.
+
+[Timeline note added for text readers] The 180 payments start at month 1 in Example 3.1 and at month 0 in Example 3.2.
+
+
+Page 7
+
+Now which of the 5 variables are you looking for? You are looking for the monthly payment, which is PMT in your calculator. Arnold financed a total of $200,000 which means he took out a loan. Thus PV is positive 200,000. The mortgage rate is 3.6% (normally shown as an annual rate), so I is 3.6%/12 = 0.3%. N is 15 X 12 = 180 months. Again, your payment is monthly, so you want to make N and I monthly. FV is 0 since he should have paid back the loan in 15 years. The answer will be $1,435.30.
+
+4. Is Perpetuity “Begin” or “End”? A perpetuity is a special type of an ordinary annuity. The difference is whereas an ordinary annuity has payments for a certain period of time, a perpetuity has payments that go on forever (a celestial annuity). As indicated in the text, in order to find the present value of a perpetuity, you divide the payment amount by the rate (in decimal format). Here is an example.
+
+Example 4.1: If you are setting up a perpetual educational fund that pays a student $40,000 a year forever starting a year from now, and if you estimate that the average future interest rate is 10%, how much do you have to put aside today?
+
+Solution 4.1: PV_perpetuity = PMT/Rate = 40,000/0.1 = $400,000
+
+What if the payment starts today rather than one period after today? As mentioned earlier, the perpetuity equation assumes that the payment is received one period after today. How do you account for one extra payment given today then? Ask yourself, if the payment is given today, do you have to discount the payment by the discount rate? If so, by how many periods? Well, if you receive money today, then there is no compound/discount effect (it is already at present value). Therefore, if the payment starts today and the payments are given forever, you can find the present value of a perpetuity by taking the perpetuity formula and adding one payment to it. Let’s look at an example of this situation below.
+
+
+Page 8
+
+Example 4.2: If you are setting a perpetual educational fund that pays a student $40,000 a year forever starting today, and if you estimate that the average future interest rate is 10%, how much do you have to put aside today?
+
+Solution 4.2: PV_perpetuity = PMT/Rate = 40,000/0.1 + $40,000 = $440,000
+
+5. The Beast: Deferred Annuity Oftentimes, students have a hard time understanding how to find the present value of a deferred annuity. Many understand that you have to take two steps to find the present value, but the second step of the process can be a bit confusing. This is often because students are not sure what the N should be for the second step.
+
+a. Deferred Annuity with End Mode Let’s think about an ordinary annuity problem where you are going to receive $5,000 a year for 4 years starting a year from now. Additionally, you will receive another $3,000 in 4 years. If your discount rate is 10%, what is the present value of the future cash flows?
+
+In this problem, you will input 5,000 as PMT, 3,000 as FV, 4 as N and 10% as I. Put your calculator in end mode and solve for PV. You will get a present value of $17,898.37. Now let’s defer the first payment of $5,000 by 4 years.
+
+In other words, you are going to receive $5,000 a year for 4 years starting in 5 years. Additionally, you will receive another $3,000 in 8 years. If your discount rate is 10%, what is the present value of the future cash flows?
+
+Before we work on this problem, let’s draw the diagram of cash flows. The left side shows the diagram of the first example with the normal ordinary annuity. PV represents the value you are looking for, PMT is $5,000 and FV is $3,000. Now, go to the right side of the diagram, which is the deferred annuity. The annuity is deferred by 4 years (in the red box).
+
+[Timeline note added for text readers] End mode. Original payments occur at years 1–4, with $3,000 extra in year 4. Deferred payments occur at years 5–8, with $3,000 extra in year 8.
+
+
+Page 9
+
+In other words, if you find the present value as you did for the normal ordinary annuity problem, your PV of $17,898.37 is now the value at the end of Year 4 (where italicized PV is in the red box). In order to find the value today, what is the next step? First, you know that $17,898.37 is the FV since that is the value at the end of Year 4. I is still 10%. How about N? Since $17,898.37 is the value at the end of Year 4 (which is one year before the first payment is given), you set N equal to 4. Since there is no payment between today and the end of Year 4, PMT is 0. The present value or today’s value of the future cash flows is $12,224.83.
+
+The bottom line is that if you face a deferred annuity problem and you use the end mode to find the value today, the N you input in your calculator in the second step of the problem is one period before the first payment is given in the ordinary annuity.
+
+b. Deferred Annuity with Begin Mode Start with a normal annuity due problem where you are going to receive $5,000 a year for 4 years starting today. Additionally, you will receive another $3,000 in 4 years. If your discount rate is 10%, what is the present value of the future cash flows?
+
+In this problem, you will input 5,000 as PMT, 3,000 as FV, 4 as N and 10% as I. Have your calculator set to begin mode. You solve for PV, which is $19,483.30. Now let’s defer the first payment of $5,000 by 4 years.
+
+In other words, you are going to receive $5,000 a year for 4 years starting in 4 years. Additionally, you will receive another $3,000 in 8 years. If your discount rate is 10%, what is the present value of the future cash flows?
+
+Before we work on this problem, let’s draw the diagram of cash flows. The left side shows the diagram of the first example with a normal annuity due. PV represents the value you are looking for, PMT is $5,000 and FV is $3,000. Now, go to the right of the arrow, which is the deferred annuity. The annuity is deferred by 4 years (in the red box).
+
+In other words, if you find the present value as you did for the normal annuity due problem, your PV of $19,483.30 is the value at the beginning of 5th year or the end of 4th year(where italicized PV is). In order to find the value today, what is your next step? First, you know that $19,483.30 is the FV since it is the value at the end of 4th year. I is still 10%. How about N? Since $19,483.30 is the value at the end of 4th year (which is the year the first payment is given), you set N equal to 4. Since there is no payment between today and the end of 4th year, PMT is 0. The present value or today’s value of the future cash flows is $13,307.36.
+
+[Timeline note added for text readers] Begin mode. Original payments occur at years 0–3, with $3,000 in year 4. Deferred payments occur at years 4–7, with $3,000 in year 8.
+
+
+Page 10
+
+What should you take home from this? If you face a deferred annuity problem and you use the begin mode to find the value today, the N you input in your calculator in the second step, unlike the ordinary deferred annuity, is the period when the first payment is given.
+
+c. Deferred Annuity with Forever Payments Consider a normal perpetuity problem where you receive $5,000 a year forever. If your discount rate is 10%, what is the present value of the future cash flows?
+
+In this problem, you use the perpetuity equation which is PV_perpetuity = PMT/I = 5,000/0.10 = $50,000. Remember that the assumption of the perpetuity formula is that the first payment is given one period after today (or the end of this period). Now let’s defer the first payment of $5,000 by 4 years.
+
+In other words, you are going to receive $5,000 a year forever. If your discount rate is 10%, what is the present value of the future cash flows?
+
+Before we work on this problem, let’s draw the diagram of cash flows again. The left side shows the diagram of the first example with the normal perpetuity. PV represents the value you are looking for and PMT is $5,000. Now, go to the right side, which is the deferred annuity. The annuity is deferred by 4 years (in the red box).
+
+In other words, if you find the present value as you did for the normal perpetuity problem, your PV of $50,000 is the value at the end of Year 4 (where the italicized PV is). In order to find the value today, what do you do? First, you know that $50,000 is the FV since that is the value at the end of Year 4. I is still 10%. How about N? Since $50,000 is the value at the end of Year 4 (which is the year the first payment is given), you set N equal to 4. Since there is no payment between today and the end of Year 4, PMT is 0. The present value or today’s value of the future cash flows is $34,150.67. So the perpetuity is similar to the ordinary annuity in that you discount the second step one period less than when the first PMT flows.
+
+[Timeline note added for text readers] The four-year delay moves the first end-of-year payment from year 1 to year 5. The $50,000 perpetuity value sits at year 4, one period earlier. The page also calls year 4 the first payment year, which conflicts with this timing.
+
+
+Page 11
+
+Let’s apply the knowledge into some example problems:
+
+Example 5.1: You have a son (Toshi) who just turned 16. Toshi is a worthy priesthood holder and a young man who is planning to go on a mission in 2 years. You as a parent want to pay his mission fund, which is $400 a month due at the beginning of each month for 2 years. If you are depositing a lump sum into an account with an 8% annual return compounded monthly, how much do you have to deposit today? If you make a monthly deposit for the next two years at the beginning of the month starting today, how much is that monthly deposit?
+
+Solution 5.1: Let’s draw a cash flow diagram.
+
+Step 1 is discounting back the $400 payments for the mission fund during Toshi’s mission. Let’s use begin mode since the mission fund is due at the beginning of each month. Since we use begin mode, you will discount twenty-four $400 payments back to the date Toshi leaves on his mission (2 years from now). Your N = 24, I = 8%/12 = 0.6667%, PMT = -400, and FV = 0. You get PV = $8,903.18 (which is the total deposit that needs to be in the account at the beginning of his mission.)
+
+Step 2 is to discount the PV to find either the lump sum or the monthly deposit. Since we used begin mode in Step 1, the PV is 24 months away from today. If you are looking for a lump sum to deposit today, your FV = 8,903.18, N = 24, I = 8%/12 = 0.6667%, and PMT = 0. Solve for PV = $7,590.82. If you are looking for the monthly deposit assuming the deposit starts today for 24 months, then your FV = 8,903.18, N = 24, I = 8%/12 = 0.6667%, and PV = 0. Solve for PMT = - $341.04. (Keep the calculator in begin mode)
+
+[Timeline note added for text readers] Deposits start at month 0 and run through month 23. The 24 mission payments start at month 24 and run through month 47.
+
+
+Page 12
+
+Example 5.2: Now you are thinking you love missionaries and you want to support missionaries forever; thus you decided to make your own perpetual missionary fund which contributes $400 a month to the Church forever. You decided to start contributing when Toshi starts going on his mission in 2 years and the first contribution is made when Toshi leaves for the MTC. Given this information, how much do you have to put in an account today? Assume that the rate is 8% forever.
+
+Solution 5.2: Let’s draw a cash flow diagram.
+
+Step 1 is discounting the $400 monthly mission fund payment by the perpetuity equation since $400 will be paid forever. The perpetuity equation says that PV_perpetuity = PMT/Rate. Two tweaks you have to remember are that you have to make the rate monthly since the payment of $400 is monthly. Also, remember the $400 is paid at the beginning of each month. 8%/12 = 0.6667%, so PV_perpetuity = 400/0.006667 + 400= $60,400.
+
+Step 2 is you have to discount $60,400 back to today. Now $60,400 is the value at which point? In 23 months? 24 months? Or 25 months? Since you used the perpetuity formula and added $400, the $60,400 is the value 24 months from now. So your FV = 60,400, N= 24, I = 8%/12 and PMT = 0. Solve for PV = $51,496.82 Alternate Solution: In Step 1, you can simply take the perpetuity formula without adding $400 to the result of the formula. If that is the case, the present value you find with the perpetuity formula is the value 23 months from now. Therefore, you have to adjust your N in the second step. The keystrokes are FV = 60,000, N= 23, I = 8%/12 and PMT = 0. Solve for PV = $51,496.82.
+
+[Timeline note added for text readers] The first $400 contribution occurs at month 24. Value the fund at month 23 before that payment or at month 24 including the immediate payment.
+
+
+Page 13
+
+Example 5.3: You just turned 25 and you are thinking about your life after you retire at the age of 65. You are estimating that you will live until you are 80 years old. You already have set retirement plans for your living. However, you are thinking it will be nice to have an extra $1000 a month at the end of each month after you retire. You can use $1,000 to travel or for birthday/Christmas presents for the family or maybe even a gym membership. You want to start saving for the extra $1,000 every month at the end of each month starting a month from today. Your account gives you 12% return a year until you pull money out of the account. How much do you have to save a month?
+
+Solution 5.3: Let’s draw a cash flow diagram. 40 yrs = 480 months 15 yrs = 180 months The first step is to discount the $1,000 annuity back. Since you will have $1,000 a month at the end of each month for 15 years, let’s use end mode. Your PMT = 1000 which is the monthly payment you will receive. The monthly rate is I = 12%/12 = 1%. You have 15 years and 12 months a year so N = 15X12 = 180, and FV = 0 since there is no lump sum at the end. Solve for PV = -83,321.66. At what period is this $83,321.66? Since you used end mode and the first $1,000 starts a month after your birthday, $83,321.66 is the value on your 65th birthday (a month before the first payment of $1,000 is given). Thus for your second step, your FV = 83,321.66, N = 40X12 = 480, I = 12%/12 = 1%, and PV = 0 with end mode since you are contributing at the end of each month starting a month from now. Solve for PMT = $7.08.
+
+[Timeline note added for text readers] Save at the end of months 1–480. The 180 retirement payments of $1,000 begin at month 481.
+
+
+Page 14
+
+6. Effective Yield Many students know how to calculate the effective yield after reading the textbook and attending the lecture, which is: 
+Effective Yield = (1 + r/m)^m − 1
+
+
+However some students may not be sure what the effective yield is and why this calculation works. Let’s think of an example. Today, you deposit $100 into a bank account that gives you annual rate of 12% compounded monthly. How much will you have in one year? When some read this, they may think that it should be $112 since the interest is 12% of $100. However, this is not correct because of monthly compounding. If the interest is compounded, you have to first divide the annual rate by the number of compounding periods. In this case, with an annual rate of 12% and the number of compounding periods of 12 (since it is monthly), your monthly rate is 1% (12%/12). If today is January 1st, then by January 31 you should have:
+Balance on Jan 31 = previous balance × (1 + Monthly Rate) = $100 X 1.01 = $101.00
+
+How about the balance on February 28? Since your principal is $100, should another $1 be simply added to the balance on January 31? The answer is NO. The interest in February occurs on not only the principal of $100, but also the interest earned previously which is $1. Thus the balance on February 28 is:
+Balance on Feb 28 = previous balance × (1 + Monthly Rate) = $101 X 1.01 = $102.01
+
+If we break down the formula a bit, you know that $ in the account in February is calculated by principal times (1+monthly rate), so the balance on February 28 is also defined as:
+Balance on Feb 28 = Principal × (1 + Monthly Rate) × (1 + Monthly Rate) = Principal × (1 + Monthly Rate)^2 = $100 × 1.01^2 = $102.01
+
+Can you see that the exponent of (1+Monthly Rate) is 2 since you have to calculate the interest once each month for 2 months? Then what is the balance on Dec 31, 12 months after you deposit? Since you have to calculate the interest once each month for 12 months, your calculation is:
+Balance on Dec 31 = Principal × (1 + Monthly Rate)^12 = $100 × 1.01^12 = $112.68 Which is the effective yield equation for this problem. Your $100 deposited at the beginning of the year earned a total interest of $12.68 instead of $12, or 12.68% of the principal instead of 12% of the principal.
+
+In other words, the annual interest of 12% compounded monthly is equivalent to the annual interest of 12.68% compounded annually. Hopefully this illustration helps us see the intuition behind the effective yield. It is the actual annual gain percentage on the principal given the power of compounding.

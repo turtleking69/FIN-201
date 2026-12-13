@@ -1,0 +1,1299 @@
+FIN 201 | Fall 2026
+
+1. Test 1 with solutions
+2. Test 2 with answer key
+3. Midterm 3 with answer key
+4. Updated formula sheet
+5. Time value of money primer
+
+The plain text uses ^ for powers and _ for subscripts. Timeline notes in brackets are added descriptions. The standalone formula sheet and the sheet inside Midterm 3 differ slightly.
+
+===== 1. Test 1 with solutions =====
+Source file: FIN201_Test1_Fall2026_WITHSOLUTIONS.docx
+
+FIN 201 -- TEST 1 -- FALL 2026 -- ANSWER KEY & SOLUTIONS
+
+1. Twenty-five years ago, you had a balance of $150,000 in your retirement account. Today, after making annual contributions for 25 years, you have $1,200,000 in the same account. If the account earned annual interest of 7.5%, how much did you contribute to the account each year?
+A. $15,446.21
+B. $4,196.21
+C. $12,996.80
+D. $3,903.45
+
+Correct answer: B
+Key idea: The $1,200,000 came from two places: the $150,000 that grew for 25 years, plus your yearly deposits. Take out what the $150,000 grew to, and the rest came from your deposits. On the calculator, enter both: PV = -150,000 and FV = 1,200,000.
+The ending balance is two parts added together: what the $150,000 grew to, plus what the yearly deposits grew to: FV = PV(1+r)^n + PMT[((1+r)^n - 1)/r]
+1,200,000 = 150,000(1.075)^25 + PMT[((1.075)^25 - 1)/0.075]
+1,200,000 = 150,000(6.0983) + PMT(67.9773)
+1,200,000 = 914,745.79 + PMT(67.9773)
+PMT = (1,200,000 - 914,745.79) / 67.9773 = $4,196.21
+Calculator
+N = 25
+I/Y = 7.5
+PV = -150,000 (money you put in is negative)
+FV = 1,200,000
+PMT = ? = -$4,196.21
+Why the other choices are wrong: A ($15,446.21) forgets the $150,000 earned interest. D ($3,903.45) uses BGN mode instead of END.
+
+2. You are about to purchase a new car, which will cost you $52,000 after taxes and fees. You are planning to pay an $8,000 down payment and then take out a six-year auto loan at an APR of 4.2%. You will make a monthly payment for the next six years starting a month from today. How much is your loan payment each month?
+A. $818.30
+B. $689.99
+C. $724.15
+D. $692.40
+E. $765.88
+
+Correct answer: D
+Key idea: You only borrow what you don't pay up front: $52,000 - $8,000 = $44,000. Payments are monthly, so put everything in months: 4.2 / 12 = 0.35 and 6 x 12 = 72.
+Loan amount = $52,000 - $8,000 = $44,000. Monthly rate i = 0.042/12 = 0.0035, n = 72 months.
+PMT = Loan x i / [1 - (1+i)^-n] = 44,000 x 0.0035 / [1 - (1.0035)^-72] = $692.40
+Calculator
+N = 72 (6 years x 12 months)
+I/Y = 0.35 (4.2 / 12)
+PV = 44,000
+FV = 0
+PMT = ? = -$692.40
+Why the other choices are wrong: A ($818.30) borrows the full $52,000 and forgets the $8,000 down payment. B ($689.99) uses BGN mode (first payment today), but the problem says the first payment is one month from today.
+
+3. You are considering using Bill Pay to pay your rent, which is $950 a month due at the beginning of each month starting today. You are going to put a lump sum of money in a savings account today that will cover your rent for a year. If you earn an APR of 3.0% on the account, how much do you have to deposit into the account?
+A. $11,244.93
+B. $11,216.89
+C. $11,067.96
+D. $11,400.00
+E. $11,150.42
+
+Correct answer: A
+Key idea: The clue is "starting today": the first rent payment happens right away. That makes it an annuity due, so put the calculator in BGN mode. Use the monthly rate: 3.0 / 12 = 0.25.
+Rent is paid at the start of each month, beginning today (an annuity due). There are n = 12 payments at a monthly rate of i = 0.03/12 = 0.0025.
+PV (annuity due) = PMT x [1-(1+i)^-n]/i x (1+i) = 950 x [1-(1.0025)^-12]/0.0025 x (1.0025) = $11,244.93
+Calculator (set to BGN mode first, because payments start today; switch back to END afterward)
+N = 12
+I/Y = 0.25 (3.0 / 12)
+PMT = -950
+FV = 0
+PV = ? = $11,244.93
+Why the other choices are wrong: B ($11,216.89) leaves the calculator in END mode, which assumes the first rent payment is a month from now. D ($11,400.00) is just 12 x $950; it ignores the interest the account earns.
+
+4. You recently had a baby girl. You want to help with her college expenses when she goes to college. Your plan is to give her $8,000 a year for 4 years starting 20 years from today. If you are planning to deposit money in an account that earns 5.5%, how much do you have to deposit today?
+A. $9,610.53
+B. $10,139.11
+C. $10,696.76
+D. $9,895.20
+E. $10,320.44
+
+Correct answer: B
+Key idea: Solve in two steps. Step 1: value the four $8,000 payments. The calculator gives that value one year before the first payment, so it is a year-19 amount. Step 2: bring it back to today with N = 19.
+Step 1: find what the four payments are worth at year 19 (one year before the first $8,000):
+PV(year19) = 8,000 x [1-(1.055)^-4]/0.055 = $28,041.20
+Step 2: bring that amount back 19 years to today: PV(today) = 28,041.20 / (1.055)^19 = $10,139.11
+Calculator
+Step 1 (value of the four payments at year 19):
+N = 4
+I/Y = 5.5
+PMT = 8,000
+FV = 0
+PV = ? = -$28,041.20
+Step 2 (value today):
+N = 19
+I/Y = 5.5
+PMT = 0
+FV = 28,041.20
+PV = ? = -$10,139.11
+Why the other choices are wrong: A ($9,610.53) uses N = 20 in Step 2 instead of 19, so it brings the money back one year too far. C ($10,696.76) uses BGN mode in Step 1, but each $8,000 is paid at the end of its year.
+
+5. What is the present value of an annual payment of $72,000 that is received in perpetuity if the discount rate is 6.5%? Assume the first payment comes one year from today.
+A. $1,107,692.31
+B. $1,040,086.67
+C. $480,000
+D. $720,000
+E. none of the above
+
+Correct answer: A
+Key idea: A perpetuity pays forever. The shortcut is payment / rate (C / r). Check: $1,107,692.31 in the bank at 6.5% earns exactly $72,000 a year.
+PV (perpetuity) = C / r = 72,000 / 0.065 = $1,107,692.31
+Why the other choices are wrong: B ($1,040,086.67) discounts one extra year. D ($720,000) uses 10% instead of 6.5%.
+
+6. Calculate the future value of the following cash flows at the end of year four if the discount rate is 6.5%. Assume the cash flows are received at the end of each year.
+
+Year 1 | Year 2 | Year 3 | Year 4
+$4,900 | $5,400 | $5,000 | $3,400
+
+A. $16,912.26
+B. $20,768.77
+C. $18,700.00
+D. $22,118.74
+
+Correct answer: B
+Key idea: Move each amount forward to year 4, then add them up. Each one grows for the years it has left: year 1 grows 3 years, year 2 grows 2, year 3 grows 1, and year 4 doesn't grow.
+FV = 4,900(1.065)^3 + 5,400(1.065)^2 + 5,000(1.065)^1 + 3,400(1.065)^0
+= 5,918.95 + 6,124.82 + 5,325.00 + 3,400.00 = $20,768.77 (rounding may vary slightly)
+Calculator (find the FV of each cash flow separately, then add)
+Year 1 cash flow: N = 3, I/Y = 6.5, PV = -4,900, PMT = 0, FV = ? = $5,918.95
+Year 2 cash flow: N = 2, I/Y = 6.5, PV = -5,400, PMT = 0, FV = ? = $6,124.82
+Year 3 cash flow: N = 1, I/Y = 6.5, PV = -5,000, PMT = 0, FV = ? = $5,325.00
+Year 4 cash flow: already at year 4 = $3,400.00
+Total = 5,918.95 + 6,124.82 + 5,325.00 + 3,400.00 = $20,768.77
+Why the other choices are wrong: C ($18,700.00) ignores interest. D ($22,118.74) grows each amount one year too many. A ($16,912.26) is less than $18,700, which is impossible.
+
+7. What is the effective annual rate if a bank charges you 8.16% compounded monthly?
+A. 8.16%
+B. 8.41%
+C. 8.47%
+D. 8.50%
+
+Correct answer: C
+Key idea: 8.16% is the advertised rate (APR). Because interest is charged monthly, you also pay interest on interest, so the real yearly rate (EAR) is a bit higher. Easy way: grow $100 for 12 months at 0.68% and see what you get.
+EAR = (1 + APR/m)^m - 1 = (1 + 0.0816/12)^12 - 1 = 8.47%
+Calculator (grow $100 for one year at the monthly rate)
+N = 12
+I/Y = 0.68 (8.16 / 12)
+PV = -100
+PMT = 0
+FV = ? = 108.47
+EAR = (108.47 - 100) / 100 = 8.47%
+Why the other choices are wrong: A (8.16%) is just the APR; it doesn't count interest on interest. B (8.41%) charges interest 4 times a year (quarterly) instead of 12. D (8.50%) charges interest nonstop (continuous compounding) instead of monthly.
+
+8. On your tenth birthday, you received $200 which you invested at 3.75% interest, compounded annually. That investment is now worth $3,074. How old are you today? (Round to the nearest year)
+A. Age 74
+B. Age 84
+C. Age 80
+D. Age 70
+
+Correct answer: B
+Key idea: Solve for N (time): N = 74 years. Careful: that is how long the money was invested, not your age. You started at age 10, so 10 + 74 = 84.
+Calculator
+PV = -200
+FV = 3074
+PMT = 0
+I/Y = 3.75
+N = ? = 74
+Age today = 10 + 74 = 84
+Why the other choices are wrong: A (Age 74) is how many years the money was invested. It forgets that you were already 10 years old.
+
+9. A bond with a face value of $1,000 is currently traded at a price of $962.15. If the coupon rate of the bond is 6.5%, which one of the following is the most feasible yield to maturity of the bond?
+A. 6.15%
+B. 6.50%
+C. 6.95%
+D. 5.90%
+
+Correct answer: C
+Key idea: No math needed. A bond priced below $1,000 always has a YTM higher than its coupon rate (above $1,000, it's lower; at exactly $1,000, they're equal). This bond costs $962.15, so the YTM must be above 6.5%, and the only choice above 6.5% is 6.95%.
+
+10. PGP Co. expects to issue a $1,000 face-value bond that matures in 9 years. The annual coupon rate is 8%, and interest payments are expected to be paid semiannually. Similar bonds are currently priced at 102.6% of face value (that is, similar bonds are currently trading for $1,026). Given this information, what is the required return by bondholders?
+A. 7.60%
+B. 7.90%
+C. 3.80%
+D. 3.95%
+E. 7.74%
+
+Correct answer: A
+Key idea: Required return means YTM, so solve for I/Y. Interest is paid twice a year, so use half-years: PMT = 40 and N = 18. The calculator gives a half-year rate, so double it.
+Semiannual coupon = 1,000 x 0.08/2 = $40, n = 18 periods, price = $1,026. Find the half-year rate i that makes this true:
+1,026 = 40 x [1-(1+i)^-18]/i + 1,000(1+i)^-18
+This is too hard to solve by hand, so use the calculator: i = 3.798% per half-year. Double it to get the yearly required return: 2 x 3.798% = 7.60%.
+Calculator
+N = 18 (9 years x 2)
+PV = -1,026
+PMT = 40
+FV = 1,000
+I/Y = ? = 3.798 (semiannual rate)
+Required return = 3.798 x 2 = 7.60%
+Why the other choices are wrong: C (3.80%) forgot to double the half-year rate. E (7.74%) is the effective rate, but bond yields are quoted as the half-year rate x 2.
+
+11. Party Time, Inc. has a 10.5% coupon bond that matures in 13 years. The bond pays interest semiannually. What is the market price of a $1,000 face-value bond if the yield to maturity is 12%?
+A. $903.65
+B. $902.48
+C. $1,585.14
+D. $942.83
+E. $960.59
+
+Correct answer: B
+Key idea: The price is what the coupons plus the $1,000 at the end are worth today. Interest is paid twice a year, so change everything to half-years: PMT = 52.50, I/Y = 6, N = 26.
+Semiannual coupon = 1,000 x 0.105/2 = $52.50, i = 0.12/2 = 6%, n = 26 periods.
+Price = 52.50 x [1-(1.06)^-26]/0.06 + 1,000(1.06)^-26 = $902.48
+Calculator
+N = 26 (13 years x 2)
+I/Y = 6 (12 / 2)
+PMT = 52.50
+FV = 1,000
+PV = ? = -$902.48
+Why the other choices are wrong: A ($903.65) treats the bond as paying once a year. C ($1,585.14) forgets to cut the coupon in half.
+
+12. You purchased a 16-year bond 9 years ago at a yield to maturity of 8.5%. The bond has a face value of $1,000 and a coupon rate of 9.5%, paid semi-annually. If the investors' required rate of return on this bond has stayed the same for 9 years, what is the price of the bond today?
+A. $1,086.59
+B. $1,051.95
+C. $1,062.03
+D. $1,020.44
+
+Correct answer: B
+Key idea: Only count the time that's left: 16 - 9 = 7 years, or 14 half-years. The past doesn't matter. Use the same 8.5% rate (4.25 per half-year).
+Semiannual coupon = 1,000 x 0.095/2 = $47.50, i = 0.085/2 = 4.25%, n = 14.
+Price = 47.50 x [1-(1.0425)^-14]/0.0425 + 1,000(1.0425)^-14 = $1,051.95
+Calculator
+N = 14 (7 years remaining x 2)
+I/Y = 4.25 (8.5 / 2)
+PMT = 47.50
+FV = 1,000
+PV = ? = -$1,051.95
+Why the other choices are wrong: A ($1,086.59) uses all 16 years, as if no time had passed. C ($1,062.03) uses 9 years, which is the time that has already gone by, not the time left.
+
+13. True or false: A bond with a coupon rate that is less than the yield to maturity will be priced at a discount.
+A. True
+B. False
+
+Correct answer: A
+Key idea: If new bonds pay 8% and this one pays only 6%, nobody will pay the full $1,000 for it. Its price drops below $1,000, which is a discount. So the answer is True.
+
+14. Bond A has 16 years to maturity and an annual coupon rate of 5.5%. Bond B has 19 years to maturity and an annual coupon rate of 4.5%. Given this information, which of the following must be true?
+A. If rates increase, Bond A will increase in value more than Bond B
+B. If rates decrease, Bond A will increase in value more than Bond B
+C. If rates increase, Bond B will increase in value more than Bond A
+D. If rates decrease, Bond B will increase in value more than Bond A
+
+Correct answer: D
+Key idea: Bond prices move opposite to rates, so A and C are out. A longer maturity and a lower coupon both make a price move more, and Bond B has both. So when rates fall, Bond B gains more.
+
+15.  A year from now, the expected price of a stock is $178 and the expected dividend is $3.00. If the required rate of return is 10%, what is the appropriate price for the stock today?
+A. $164.55
+B. $179.67
+C. $161.82
+D. $181.00
+
+Correct answer: A
+Key idea: Holding the stock for one year gets you the $3.00 dividend plus the $178 sale price. Add them and bring the total back one year at 10%.
+Formula
+P0 = (D1 + P1) / (1 + r)
+P0 = (3.00 + 178.00) / (1 + 0.10)
+P0 = 181.00 / 1.10 = $164.55
+Calculator
+N = 1
+I/Y = 10
+PMT = 3
+FV = 178
+PV = ? = -$164.55
+Why the other choices are wrong: C ($161.82) forgets the $3.00 dividend. D ($181.00) adds the dividend and the price but forgets to bring the money back to today.
+
+16. A rapidly growing company just paid a dividend of $2.20 a share. For the next three years, the earnings growth rate is projected to be 24% each year, and then 6.5% each year thereafter. If the required rate of return is 9.5%, what is the value of the stock? (answers rounded to nearest dollar)
+A. $112
+B. $115
+C. $122
+D. $95
+
+Correct answer: C
+Key idea: Two parts. Part 1: grow the dividend 24% a year to get D1, D2, and D3. Part 2: the steady-growth formula uses D4 (D3 x 1.065) and gives the stock's value at year 3. Then bring everything back to today.
+D1 = 2.20(1.24) = 2.728, D2 = 2.728(1.24) = 3.383, D3 = 3.383(1.24) = 4.195
+Terminal value (what the stock is worth at year 3): TV3 = D3(1.065)/(0.095-0.065) = 4.195(1.065)/0.03 = $148.91
+PV = 2.728/1.095 + 3.383/1.095^2 + 4.195/1.095^3 + 148.91/1.095^3 = $121.92 ≈ $122
+Calculator (find TV3 with the formula above, then discount each amount)
+D1: N = 1, I/Y = 9.5, PMT = 0, FV = 2.728, PV = ? = -2.49
+D2: N = 2, I/Y = 9.5, PMT = 0, FV = 3.383, PV = ? = -2.82
+D3 + TV3: N = 3, I/Y = 9.5, PMT = 0, FV = 4.195 + 148.91 = 153.10, PV = ? = -116.61
+Value today = 2.49 + 2.82 + 116.61 = $121.92 ≈ $122
+Why the other choices are wrong: A ($112) brings the year-3 value back 4 years instead of 3. B ($115) uses D3 instead of D4 in the constant growth formula.
+
+17. A preferred stock pays an annual dividend of $4.00. If the return required by shareholders is 12% and the company is expecting sales growth of 4.5%, then the price per share for this preferred stock is _______.
+A. $33.33
+B. $53.33
+C. $55.73
+D. $88.89
+
+Correct answer: A
+Key idea: Preferred dividends never change, so Price = Dividend / r. The 4.5% sales growth is a trick; ignore it.
+Preferred dividends stay the same no matter how sales grow, so the price is: P0 = Div/r = $4/.12 = $33.33
+Why the other choices are wrong: B ($53.33) uses the growth formula: $4 / (0.12 - 0.045). C ($55.73) grows the dividend first and then uses the growth formula. D ($88.89) divides by 4.5% instead of 12%. All three wrongly use the sales growth.
+
+18.  The price of Some Co. stock is $54.54; its expected dividend next year is $6.00, and its constant annual growth rate thereafter is 5.0%. What is the required rate of return on the stock?
+A. 16.55%
+B. 16.00%
+C. 11.00%
+D. 17.00%
+E. None of the above
+
+Correct answer: B
+Key idea: Return = dividend yield + growth. Dividend yield = $6.00 / $54.54 = 11.00%. Add the 5.0% growth to get 16.00%. The $6.00 is already next year's dividend, so don't grow it.
+Formula: r = (D1 / P0) + g
+r = (6.00 / 54.54) + 0.05 = 16.00%
+Why the other choices are wrong: A (16.55%) grows the $6.00 dividend by 5% first, but it is already next year's dividend. C (11.00%) stops after the dividend yield and forgets to add the 5% growth.
+
+19. KLM's most recent dividend was $1.65 per share, and the stock is selling today in the market for $42. The dividend is expected to grow at a rate of 3.2% per year for the foreseeable future. If the return is 7.5% on investments with comparable risk, should you purchase the stock?
+A. No, because the stock is overpriced $2.40.
+B. No, because the stock is overpriced $3.63.
+C. Yes, because the stock is underpriced $2.40.
+D. Yes, because the stock is underpriced $3.63.
+
+Correct answer: A
+Key idea: Find what the stock is worth, then compare it to the price. Worth less than the price means overpriced, so don't buy. The formula needs next year's dividend, so grow the $1.65 first: $1.65 x 1.032.
+D1 = 1.65(1.032) = $1.7028
+Value of the stock to you (intrinsic value) = D1/(r-g) = 1.7028/(0.075-0.032) = $39.60
+The stock is worth $39.60 to you, but it costs $42. You would pay $42 - $39.60 = $2.40 too much, so it is overpriced. Don't buy it.
+Why the other choices are wrong: B ($3.63) puts $1.65 into the formula without growing it first. C and D get the decision backwards: the stock is worth less than its price, so it is overpriced, not underpriced.
+
+20. In corporate bankruptcy, claimants are paid in which of the following orders?
+A. Debt holders first, common stockholders next, and preferred stockholders last.
+B. Debt holders first, preferred stockholders next, and common stockholders last.
+C. Preferred stockholders first, common stockholders next, and debt holders last.
+D. Common stockholders first, debt holders next, and preferred stockholders last.
+
+Correct answer: B
+Key idea: Think of a line to get paid. Lenders (debt holders) go first, preferred stockholders next, and common stockholders last. The safer the claim, the earlier it gets paid.
+
+
+===== 2. Test 2 with answer key =====
+Source file: FIN201_Test2_WAnswers (1).docx
+
+FIN 201 -- TEST 2 -- FALL 2026 -- ANSWER KEY
+
+1. Which one of the following types of risk is measured by the standard deviation of an individual stock’s returns?
+A. Systematic risk only
+B. Total risk
+C. Market risk only
+D. Idiosyncratic risk only
+
+Explanation: Standard deviation captures the overall variability of a stock’s returns. It therefore measures total risk. Systematic and firm-specific risk are components of total risk.
+
+2. A stock has a beta of 1.40. The risk-free rate is 3.5% and the market risk premium is 6.0%. What is the stock’s required return according to CAPM?
+A. 7.0%
+B. 9.5%
+C. 11.9%
+D. 12.4%
+
+Explanation: CAPM = 3.5% + 1.40(6.0%) = 3.5% + 8.4% = 11.9%.
+
+3. Which of the following is an example of systematic risk?
+A. A strike by employees of a company
+B. The loss of a patent by a company
+C. A recession that reduces sales across many industries
+D. The unexpected resignation of a company’s CEO
+
+Explanation: A recession can affect many companies and securities at the same time. It is therefore systematic, or market, risk.
+
+4. Two stocks have standard deviations of 18% and 22%. They are equally weighted and are perfectly positively correlated (correlation = 1.0). What is the standard deviation of the two-stock portfolio?
+A. 20.0%, the weighted average of the two standard deviations
+B. Less than 20.0%, because combining two stocks always reduces risk
+C. 0%, because the two stocks offset each other
+D. 40.0%, the sum of the two standard deviations
+
+Explanation: With perfect positive correlation, there is no diversification benefit, so the portfolio standard deviation equals the weighted average: 0.50(18%) + 0.50(22%) = 20.0%. Risk is reduced only when the correlation is less than 1.0.
+
+5. According to the CAPM, why are investors compensated only for systematic risk and not for firm-specific risk?
+A. Systematic risk is measured by standard deviation, while firm-specific risk is measured by beta
+B. Firm-specific risk is always larger than systematic risk
+C. Investors prefer firm-specific risk to systematic risk
+D. Firm-specific risk can be eliminated through diversification, but systematic risk cannot
+
+Explanation: Investors can eliminate firm-specific (idiosyncratic) risk at little cost by holding a diversified portfolio, so the market does not reward them for bearing it. Systematic risk affects all securities and cannot be diversified away, so it is the only risk that earns a premium. Beta measures systematic risk; standard deviation measures total risk.
+
+6. A stock currently sells for $40.00. You expect it to pay a $1.20 dividend and to sell for $44.00 one year from now. The stock’s beta is 1.30, the risk-free rate is 3%, and the market risk premium is 7%. Based on the Security Market Line (i.e., the CAPM), the stock is:
+A. Undervalued, because its expected return of 13.0% is above its required return of 12.1%
+B. Overvalued, because its expected return of 13.0% is above its required return of 12.1%
+C. Undervalued, because its expected return of 10.0% is below its required return of 12.1%
+D. Overvalued, because its expected return of 10.0% is below its required return of 12.1%
+
+Explanation: Expected return = ($44.00 − $40.00 + $1.20) / $40.00 = $5.20 / $40.00 = 13.0%. Required return = 3% + 1.30(7%) = 3% + 9.1% = 12.1%. Because the expected return is above the required return, the stock plots above the SML and is undervalued.
+Use the following information to answer Questions 7 and 8.
+An investment has the following possible annual returns:
+
+Economic Condition | Probability | Return
+Strong growth | 0.20 | 16%
+Normal growth | 0.50 | 10%
+Recession | 0.30 | 2%
+
+
+7. What is the expected return on the investment?
+A. 8.0%
+B. 8.8%
+C. 9.6%
+D. 10.0%
+
+Explanation: Expected return = .20(16%) + .50(10%) + .30(2%) = 3.20% + 5.00% + 0.60% = 8.80%.
+
+8. What is the approximate standard deviation of the investment’s returns? For this question, assume the expected return is 6% (note: this is NOT the correct answer to question 7)
+A. 4.2%
+B. 4.6%
+C. 5.0%
+D. 5.7%
+
+Explanation: Using the expected return of 6%: variance = .20(16 − 6)² + .50(10 − 6)² + .30(2 − 6)² = 20 + 8 + 4.8 = 32.8. Standard deviation = √32.8 = 5.73%, or about 5.7%.
+
+9. Why is the after-tax cost of debt lower than the before-tax cost of debt?
+A. Interest payments create a tax shield for the firm
+B. Bondholders do not receive interest payments
+C. Dividends are deductible but interest is not
+D. Debt does not require a return to investors
+
+Explanation: Interest expense is generally tax deductible for a company/corporation. The resulting tax reduction is called the interest tax shield. Dividends are not treated the same way.
+
+10. A firm expects to pay a dividend of $2.40 next year, and dividends are expected to grow at 5% per year indefinitely. The stock currently sells for $40.00. If the firm issues new common stock, flotation costs will be 6% of the price. What is the cost of new common equity?
+A. 6.4%
+B. 10.6%
+C. 11.0%
+D. 11.4%
+
+Explanation: Net proceeds = $40.00(1 − .06) = $37.60. From the GGM, we get the cost of new common equity = $2.40 / $37.60 + 5% = 6.38% + 5.0% = 11.38%, or about 11.4%. Next year’s dividend is given, so it is not grown again.
+
+11. A firm’s WACC is 10%. It is evaluating a project that is much riskier than its existing operations. If the firm uses its WACC as the discount rate for this project, it will most likely:
+A. Value the project correctly, because the WACC applies to all of the firm’s projects
+B. Undervalue the project, because the discount rate is too high
+C. Overvalue the project, because the discount rate is too low for the project’s risk
+D. Have no effect, because the discount rate does not affect project value
+
+Explanation: The WACC reflects the risk of the firm’s existing (average-risk) operations. A riskier project should be discounted at a higher rate. Using the lower firm-wide WACC overstates the project’s value and can lead the firm to accept a project that does not earn enough for its risk.
+
+12. A company’s target capital structure is 40% debt and 60% common equity. The before-tax cost of debt is 8%, the cost of equity is 14%, and the tax rate is 30%. What is the firm’s WACC?
+A. 8.24%
+B. 10.64%
+C. 11.60%
+D. 12.80%
+
+Explanation: After-tax debt cost = 8%(1 − .30) = 5.6%. WACC = .40(5.6%) + .60(14%) = 2.24% + 8.40% = 10.64%.
+
+13. A company can issue new preferred stock for $24 per share. The annual dividend is $2.16, and flotation costs are $1.20 per share. What is the cost of new preferred stock?
+A. 8.3%
+B. 9.5%
+C. 10.0%
+D. 11.1%
+
+Explanation: Net proceeds = $24.00 − $1.20 = $22.80. Cost of new preferred stock = $2.16 / $22.80 = 9.47%, or about 9.5%.
+
+14. A firm’s stock is selling for $50.00. It just paid a dividend of $2.00, and dividends are expected to grow at 5% indefinitely. What is the cost of retained earnings (i.e., internally generated equity) using the Gordon Growth Model?
+A. 4.0%
+B. 5.0%
+C. 9.0%
+D. 9.2%
+
+Explanation: First calculate next year’s dividend: D1 = $2.00(1.05) = $2.10. Cost of equity = $2.10/$50 + 5% = 4.2% + 5.0% = 9.2%.
+Use the following information to answer Questions 15–17.
+Harbor Manufacturing has $1.8 million of debt, $300,000 of preferred stock, and $900,000 of common equity. The firm’s marginal tax rate is 30%. Its newly issued bonds have a face value of $1,000, a 9% annual coupon paid semiannually, and 10 years to maturity. The bonds currently sell for $1,050. Preferred stock sells for $20 per share and pays an annual dividend of $1.60. Harbor’s beta is 1.20, the risk-free rate is 4%, and the market risk premium is 6%. Ignore flotation costs.
+
+15. What is the approximate before-tax cost of Harbor’s debt?
+A. 4.1%
+B. 8.3%
+C. 8.7%
+D. 9.0%
+
+Explanation: The bond pays $45 every six months and has 20 six-month periods. BA II Plus: 2nd CLR TVM; N = 20; PV = −1050; PMT = 45; FV = 1000; CPT I/Y. The periodic yield is about 4.13%. Because the periods are semiannual, annualized cost = 4.13% × 2 = 8.26%, or about 8.3%.
+
+16. What is Harbor’s cost of common equity using CAPM?
+A. 9.2%
+B. 10.0%
+C. 11.2%
+D. 12.4%
+
+Explanation: CAPM = 4% + 1.20(6%) = 4% + 7.2% = 11.2%.
+
+17. For this question only, assume Harbor’s before-tax cost of debt is 7.0% and its cost of common equity is 14.0%. What is Harbor Manufacturing’s WACC?
+A. 6.8%
+B. 7.3%
+C. 7.9%
+D. 8.6%
+
+Explanation: Total capital = $1.8m + $0.3m + $0.9m = $3.0m. Weights are debt 60%, preferred 10%, and common 30%. After-tax debt cost = 7%(1 − .30) = 4.9%. Preferred cost = $1.60/$20 = 8.0%. Common cost = 14% (given). WACC = .60(4.9%) + .10(8.0%) + .30(14%) = 2.94% + .80% + 4.2% = 7.94%, or about 7.9%.
+
+18. Which asset is generally the most difficult to value using a replacement-cost approach?
+A. Inventory
+B. Land
+C. Office computers
+D. A patent
+
+Explanation: A patent is an intangible asset. Its replacement cost is difficult to observe or estimate reliably.
+
+19. Why might a privately owned company sell for less than a similar publicly traded company?
+A. Private companies always earn lower profits
+B. Private company shares are less liquid
+C. Public companies have no business risk
+D. Private companies cannot pay dividends
+
+Explanation: Shares in a private company are harder to sell because there is no public stock market where investors can readily buy and sell them. Buyers may therefore pay less for ownership in a private company.
+
+20. In a constant-growth FCFF valuation, holding everything else constant, what happens to the estimated value of the firm if its WACC increases?
+A. It decreases, because future cash flows are discounted at a higher rate
+B. It increases, because investors require a higher return
+C. It does not change, because FCFF is not affected by the WACC
+D. It increases, because the difference between the WACC and the growth rate becomes larger
+
+Explanation: Firm value = FCFF1 / (WACC − g). A higher WACC increases the denominator, so the present value of future cash flows falls. A higher required return means investors are willing to pay less today for the same cash flows.
+
+21. A company had FCFF of $12.0 million last year, is expected to grow at 4% indefinitely, and has a WACC of 9%. It has market-value debt of $40 million and 5 million shares outstanding. What is the estimated price per share (round your answer to the nearest $1)?
+A. $40
+B. $42
+C. $48
+D. $50
+
+Explanation: FCFF1 = $12.0m(1.04) = $12.48m. Enterprise value = $12.48m/(.09 − .04) = $249.60m. Equity value = $249.60m − $40.00m = $209.60m. Price/share = $209.60m / 5m = $41.92.
+Use the following information to answer Questions 22 and 23.
+Northstar has FCFF of $10.0 billion in the most recent year. FCFF is expected to grow by 20% in Year 1, 15% in Year 2, and 10% in Year 3. After Year 3, FCFF is expected to grow at 4% indefinitely. Northstar’s WACC is 9% and its cost of equity is 12%. The market value of debt is $50 billion and 2.5 billion shares are outstanding.
+
+22. What is the estimated value of the firm (enterprise value) for Northstar?
+A. $203.0 billion
+B. $250.0 billion
+C. $278.2 billion
+D. $315.7 billion
+
+Explanation: FCFF1 = 10.0(1.20) = 12.00; FCFF2 = 12.00(1.15) = 13.80; FCFF3 = 13.80(1.10) = 15.18. FCFF4 = 15.18(1.04) = 15.7872. Terminal value at end of Year 3 = 15.7872/(.09 − .04) = $315.744b. Enterprise value = 12/1.09 + 13.8/1.09² + (15.18 + 315.744)/1.09³ = approximately $278.16b.
+
+23. For this question only, assume Northstar’s firm value (enterprise value) is $260.0 billion. What is the estimated price per share of Northstar’s common stock?
+A. $20.00
+B. $64.00
+C. $84.00
+D. $104.00
+
+Explanation: Using the given value of the firm: equity value = $260.0b − $50.0b = $210.0b. Price/share = $210.0b / 2.5b = $84.00.
+
+24. A comparable company has a P/E ratio of 18.5. A smaller company being valued has earnings of $6.0 million. Using the comparable-company approach and ignoring any valuation adjustments, what is the estimated value of the smaller company?
+A. $111 million
+B. $24 million
+C. $18.5 million
+D. $324 million
+
+Explanation: Comparable-company value = P/E × earnings = 18.5 × $6.0m = $111m.
+
+25. Wow! I’m tired. Just count this question as:
+A. Right
+B. Wrong
+C. Wrong
+D. Wrong
+
+Explanation: A is the best choice
+
+ANSWER LIST
+
+1. B
+
+2. C
+
+3. C
+
+4. A
+
+5. D
+
+6. A
+
+7. B
+
+8. D
+
+9. A
+
+10. D
+
+11. C
+
+12. B
+
+13. B
+
+14. D
+
+15. B
+
+16. C
+
+17. C
+
+18. D
+
+19. B
+
+20. A
+
+21. B
+
+22. C
+
+23. C
+
+24. A
+
+25. A (any)
+
+
+===== 3. Midterm 3 with answer key =====
+Source file: Midterm 3 Exam_and_Answer_Key Final Version.docx
+
+FIN 201 -- TEST 3 -- FALL 2026 -- Holmes
+Please do not write on this exam. A formula sheet is provided at the end of the exam.
+
+1. By definition, the change in a firm's cash balance must equal:
+A. Cash flow from financing less the change in gross fixed assets.
+B. Cash flow from investing minus the change in total assets.
+C. Cash flow from operations, plus cash flow from investing, plus cash flow from financing.
+D. Cash flow from operations plus the change in total assets.
+
+2. A firm had retained earnings of $180 million last year. This year's net income was $96 million, and the firm paid $41 million in dividends. What is this year's retained earnings balance?
+A. $221 million
+B. $235 million
+C. $276 million
+D. $139 million
+
+3. The 20X3 financial statements for Kestrel Inc. report retained earnings of $12 million and cash of $25 million. During 20X3 the firm paid a cash dividend of $4 million. Other things constant, if Kestrel had NOT paid the dividend, its:
+A. Retained earnings would be $16 million and cash would be $29 million.
+B. Retained earnings would be $12 million and cash would be $29 million.
+C. Retained earnings would be $16 million and cash would be $25 million.
+D. Retained earnings would be $8 million and cash would be $21 million.
+
+4. A company has total current assets of $185 million, net fixed assets of $240 million, and total owners' equity of $160 million. What are the company's total liabilities?
+A. $425 million
+B. $80 million
+C. $585 million
+D. $265 million
+
+5. A firm has $40 million in cash, $70 million in accounts receivable, $50 million in inventories, $60 million in accounts payable, and $150 million in gross fixed assets this year. Accumulated depreciation was $20 million last year, and depreciation expense this year was $8 million. No assets were sold during the year. What is the firm's total assets balance?
+A. $290 million
+B. $282 million
+C. $310 million
+D. $342 million
+
+6. If a firm pays cash dividends to its shareholders, the dividends should be recorded:
+A. Under cash flow from investing.
+B. Under cash flow from operations.
+C. Under cash flow from financing.
+D. Nowhere in the statement of cash flows.
+
+7. Depreciation expense is:
+A. Listed on the income statement and is a non-cash expense that provides the firm a tax benefit.
+B. Listed on the balance sheet and represents actual cash the firm spent in its operations.
+C. Listed on the income statement and represents actual cash the firm spent in its operations.
+D. Listed on the balance sheet and is the sum of all depreciation on the firm's assets over the years.
+
+8. This year, a firm's inventories increased by $300,000 and its accounts payable increased by $120,000. Holding everything else constant, what is the combined effect of these two changes on cash flow from operations (CFO)?
+A. I’m sick of accounting, but please count this question correct anyway
+B. I don’t care about my grade so count this question wrong
+C. Please give my points on this question to someone in need
+D. These answers are kinda weird so do whatever you want
+
+9. Inventories are often listed at the end of the current assets section of the balance sheet because:
+A. Firms are expected to pay suppliers for inventories first.
+B. Inventories are often the least liquid of the current assets.
+C. Inventories usually have the highest dollar value of the current assets.
+D. Current assets are listed in alphabetical order.
+Use the following information to answer Questions 10–12.
+Datac Inc. and its industry have the following ratios:
+
+Ratio | Industry | Datac Inc.
+Gross Margin | 13.72% | 11.79%
+Operating Margin | 6.01% | 5.01%
+Net Margin | 4.51% | 3.00%
+ROE | 13.8% | 15.7%
+Equity Multiplier | 2.78 | 8.05
+Times Interest Earned | 5.07 | 8.60
+AR Turnover | 5.75 | 2.68
+Inventory Turnover | 8.37 | 11.05
+Quick Ratio | 0.33 | 1.07
+Current Ratio | 0.51 | 1.20
+Total Asset Turnover | 1.10 | 0.65
+
+
+10. Based on the ratios in the table, the primary reason Datac's operating margin is below the industry average is that Datac has:
+A. Higher operating expenses relative to sales.
+B. Higher interest expense relative to sales.
+C. Higher production costs (COGS) relative to sales.
+D. Lower total asset turnover.
+
+11. Which of the following statements about Datac's liquidity is most accurate?
+A. Datac is more liquid than the industry based on both its current and quick ratios.
+B. Datac is less liquid than the industry based on both its current and quick ratios.
+C. Datac's higher quick ratio is due to holding more inventory than the industry.
+D. Datac's current ratio is higher than the industry's, but its quick ratio is lower.
+
+12. Using the DuPont relationships, Datac's return on assets (ROA) compared with the industry's ROA is closest to:
+A. 1.95% vs. 4.96%
+B. 3.00% vs. 4.51%
+C. 15.7% vs. 13.8%
+D. 24.15% vs. 12.54%
+
+13. Pine Co. has a net margin of 8%, sales of $15 million, and total assets of $10 million. The industry average ROE is 0.36. What equity multiplier must the firm have to match the industry ROE?
+A. 50.0%
+B. 6.7
+C. 3
+D. 75.0%
+
+14. A firm collects its accounts receivable in 30 days on average, has $150 million in accounts receivable, and 75% of its total sales are credit sales. What are the firm's total sales? Assume 1 year = 360 days.
+A. $1,800 million
+B. $1,350 million
+C. $4,500 million
+D. $2,400 million
+
+15. Your firm has sales of $5,000,000 and a gross margin of 40%. The industry average gross margin is 45%. To match the industry, what should the firm's cost of goods sold be?
+A. $3,000,000
+B. $2,250,000
+C. $2,750,000
+D. $2,000,000
+
+16. Which of the following transactions does NOT change a firm's quick ratio?
+A. Collecting accounts receivable in cash.
+B. Purchasing inventory with cash.
+C. Issuing long-term debt for cash.
+D. Selling inventory for cash.
+
+17. Firm X has a higher debt ratio than its competitor, Firm Y, but both firms have the same return on equity. Therefore, Firm X:
+A. Must have a higher net profit margin than Firm Y.
+B. Must have a lower equity multiplier than Firm Y.
+C. Must have a lower return on assets than Firm Y.
+D. Must have a higher total asset turnover than Firm Y.
+Use the following information to answer Questions 18–20.
+Big Test Inc. had sales of $100mm last year. Its balance sheet from last year and its projections for next year are shown below. Use the standard assumptions from lecture.
+
+Assets | $mm | Liabilities & Equity | $mm
+Current assets | 20 | Accounts payable | 10
+Fixed assets | 90 | Notes payable | 20
+ |  | Long-term liabilities | 30
+ |  | Common stock | 20
+ |  | Retained earnings | 30
+Total assets | 110 | Total liabilities & equity | 110
+
+
+Next Year's Projections
+Sales growth | 25%
+Increase in fixed assets | $30mm
+Net margin | 6%
+Dividend payout ratio | 30%
+
+
+18. What is the forecast level of total assets for next year?
+A. $137.5mm
+B. $145.0mm
+C. $140.0mm
+D. $120.0mm
+
+19. What is the forecast level of retained earnings for next year?
+A. $32.25mm
+B. $37.50mm
+C. $35.25mm
+D. $34.20mm
+
+20. What is the firm's discretionary financing needed (DFN) for next year?
+A. $27.25mm
+B. $32.50mm
+C. $22.25mm
+D. $28.30mm
+
+21. Harlow Co. projects total assets of $50 million next year. Before raising any new funds, its projected liabilities are $26 million and its projected owners' equity is $20 million, so its DFN is $4 million. If Harlow wants a debt ratio of exactly 55% next year, how much of the DFN must it raise by issuing new common stock? Make sure to look for hints in the provided answers.
+A. $1.5 million
+B. $1.8 million
+C. $4.0 million
+D. $2.5 million (hint: this is the correct answer)
+
+22. A firm is projecting sales growth of 10% next year. Management has publicized these goals: finance 60% of assets with debt; retain 40% of earnings; maintain a net margin of 5%; avoid issuing new equity; keep total asset turnover constant at 1.0. Can the firm meet its stated goals and growth target?
+A. Yes. The sustainable growth rate is 10%.
+B. No. The sustainable growth rate is 5%, which is below the 10% target.
+C. Yes. The sustainable growth rate is 12.5%, which exceeds the 10% target.
+D. No. The sustainable growth rate is 2%, which is below the 10% target.
+
+23. Holding all other things constant, which of the following is most likely to decrease a firm's discretionary financing needed?
+A. An increase in the dividend payout ratio.
+B. An increase in projected sales growth.
+C. A decrease in the net profit margin.
+D. An increase in the retention ratio.
+
+24. Holding all other things constant, which of the following is most likely to increase a firm's sustainable growth rate?
+A. An increase in the dividend payout ratio.
+B. A decrease in total asset turnover.
+C. An increase in the debt ratio.
+D. A decrease in the net profit margin.
+
+25. You projected Canyon Corp.'s balance sheet as follows: current assets $400,000; fixed assets $300,000; accounts payable $120,000; notes payable $130,000; long-term debt $150,000; owners' equity $200,000. What is the firm’s DFN?
+A. $100,000
+B. $50,000
+C. $200,000
+D. $150,000
+
+FIN 201 -- TEST 3 -- FORMULA SHEET
+Notation: ^ denotes a power, _ indicates a subscript, and sum(i=1..n, expression) adds the expression over the indicated range.
+
+Chapter 3
+Current Ratio = Current Assets / Current Liabilities
+Quick Ratio = (Current Assets − Inventory) / Current Liabilities
+Average Collection Period = Accounts Receivable / (Daily Credit Sales)
+Accounts Receivable Turnover = Credit Sales / Accounts Receivable
+Inventory Turnover = COGS / Inventory
+Total Asset Turnover = Sales / Total Assets
+Fixed Asset Turnover = Sales / Fixed Assets
+OIROI = Operating Income / Total Assets
+Times Interest Earned = EBIT / Interest Expense
+Debt Ratio = Total Debt / Total Assets
+Return on Assets = Net Income / Total Assets
+Return on Equity = Net Income / Total Equity = Net Margin × Tot. Asset Turnover × Leverage Multiplier
+Gross Margin = Gross Profit / Sales
+Operating Margin = EBIT / Sales
+Net Margin = Net Income / Sales
+Leverage (Equity) Multiplier = Total Assets / Total Equity
+Free Cash Flow to Firm = EBIT − Tax Expense + Depreciation − CapEx − Increase in NWC
+Free Cash Flow to Equity = NI + Depreciation − CapEx − Increase in NWC + Increase in LTD
+Net Working Capital = Current Assets − Current Liabilities
+Costly Capital = All interest-bearing Debt + Total Equity
+Economic Value Added = NOPAT − WACC × Costly Capital
+Return on Invested Capital = NOPAT / Costly Capital
+Net Operating Profit After Tax = EBIT × (1 − t)
+  t = tax rate
+
+Chapter 4
+New Retained Earnings = Old RE + Net Income − Dividends = Old RE + Proj. Sales × Net Margin × (1 − Payout Ratio)
+Earnings Per Share = Net Income / # of Shares Outstanding
+Dividends Per Share = Dividends / # of Shares Outstanding
+Discretionary Financing Needed = Proj. Total Assets − (Proj. Total Liabilities + Proj. Total Equity)
+Sustainable Growth Rate = ROE × (1 − Payout Ratio)
+Payout Ratio = Dividends / Net Income
+Retention Ratio (aka Plowback) = 1 − Payout Ratio
+
+Chapter 5
+Future Value – Lump Sum = PV × (1 + i)^n
+  n = # of compounding periods
+Future Value – Ordinary Annuity = PMT × [(1 + i)^n − 1] / i
+  i = interest
+Present Value – Lump Sum = FV / (1 + i)^n
+Present Value – Ordinary Annuity = PMT × [1 − 1/(1 + i)^n] / i
+PV of a Perpetuity = PMT / i
+Effective Yield = (1 + i/m)^m − 1
+  m = # of compounding per year
+
+Chapter 7
+Preferred Stock Valuation = D / k_PS
+  k_PS = Cost of Preferred Stock
+Gordon Growth Model = D_1 / (k_CS − g)
+  k_CS = Cost of Common Stock
+
+Chapter 8
+Annualized Return = [(P_1 − P_0 + CFs) / P_0] × (360 / Holding Period)
+Expected Return w/ Probability and Return = sum(i=1..n, p_i × R_i) = p_1 × R_1 + p_2 × R_2 + p_3 × R_3 + … + p_n × R_n
+  p_i = Probability of ith Condition; R_i = Return of ith Condition
+Expected Return w/ n-size sample = sum(i=1..n, R_i) / n = (R_1 + R_2 + R_3 + … + R_n) / n
+Standard Deviation w/ Probability and Return = √[sum(i=1..n, (R_i − R_mean)^2 × P_i)] = √[(R_1 − R_mean)^2 × P_1 + (R_2 − R_mean)^2 × P_2 + … + (R_n − R_mean)^2 × P_n]
+Standard Deviation w/ n-size sample = √[sum(i=1..n, (R_i − R_mean)^2) / (n − 1)] = √{[(R_1 − R_mean)^2 + (R_2 − R_mean)^2 + … + (R_n − R_mean)^2] / (n − 1)}
+  R_mean = expected return
+Capital Asset Pricing Model = R_i = R_rf + β(R_m − R_rf)
+
+Chapter 9
+Weighted Average Cost of Capital = WACC = (C/V)k_cs + (P/V)k_ps + (D/V)k_d(1 − t)
+  C = market value of common stock, P = market value of preferred stock, D = market value of debt, V = C + P + D, k_cs = cost of common stock, k_ps = cost of preferred stock, k_d = cost of debt, t = tax rate
+After-Tax Cost of Debt = k_d × (1 − t)
+  k_d = before-tax cost of debt, t = tax rate
+Cost of New Preferred Stock = D / (P − F)
+  D = annual dividend, P = price per share, F = flotation cost per share
+Cost of New Common Stock = D_1 / [P_0 × (1 − f)] + g
+  f = flotation cost as a % of price, g = constant growth rate
+
+Chapter 10
+Degree of Operating Leverage = % change in EBIT / % change in Sales = (Sales − VC) / EBIT
+  VC = Variable cost
+Degree of Financial Leverage = % change in EPS / % change in EBIT = EBIT / (EBIT − Interest Exp)
+Degree of Combined Leverage = % change in EPS / % change in Sales = (Sales − VC) / (EBIT − Interest Exp)
+Breakeven = Total Fixed Costs / $ Unit Contribution Margin
+
+Chapter 11
+Net Present Value = NPV = sum(t=1..T, CF_t / (1 + k)^t) − IO
+  IO = Initial outlay; CF_t = Cash Flow at time t
+Profitability Index = PI = [sum(t=1..T, CF_t / (1 + k)^t)] / IO
+  k = Discount rate
+Internal Rate of Return = IO = sum(t=1..T, CF_t / (1 + IRR)^t)
+Breakeven = Total Fixed Costs / $ Unit Contribution Margin
+
+Chapter 12
+Straight Line Depreciation = (Depreciable Assets − Salvage Value) / Life
+
+Chapter 13
+Value of the Firm = sum(t=1..T, FCFF_t / (1 + WACC)^t)
+  t = time
+Value of the Firm – Constant Growth = FCFF_1 / (WACC − g), where FCFF_1 = FCFF_0 × (1 + g)
+  g = constant growth rate
+Value of the Equity of the Firm = sum(t=1..T, FCFE_t / (1 + k_e)^t)
+  k_e = Cost of equity
+
+FIN 201 -- TEST 3 -- ANSWER KEY
+1-C   2-B   3-A   4-D   5-B   6-C   7-A   8-any   9-B   10-C   11-A   12-A   13-C   14-D   15-C   16-A   17-C   18-B   19-C   20-A   21-any   22-B   23-D   24-C   25-A
+
+1. C
+Every change in cash is classified as operating, investing, or financing, so ΔCash = CFO + CFI + CFF.
+
+2. B
+RE = beginning RE + net income − dividends = 180 + 96 − 41 = $235 million.
+
+3. A
+A cash dividend reduces both retained earnings and cash by the dividend amount. Without it, RE = 12 + 4 = $16 million and cash = 25 + 4 = $29 million.
+
+4. D
+Total assets = 185 + 240 = $425 million. Liabilities = Assets − Equity = 425 − 160 = $265 million.
+
+5. B
+Accumulated depreciation this year = 20 + 8 = $28 million, so net fixed assets = 150 − 28 = $122 million. Total assets = 40 + 70 + 50 + 122 = $282 million. Accounts payable is a liability and is excluded.
+
+6. C
+Dividends are a payment to the firm's owners, so they are a financing cash flow.
+
+7. A
+Depreciation is a non-cash income statement expense that reduces taxable income. The cumulative amount (accumulated depreciation) is what appears on the balance sheet.
+
+8. Any
+An increase in inventory uses cash (−$300,000); an increase in accounts payable is a source of cash (+$120,000). Net effect = −$180,000.
+
+9. B
+Current assets are listed in order of liquidity. Inventory must be sold and then collected before it becomes cash, so it is usually the least liquid.
+
+10. C
+Stretch question. Datac's gross margin is 1.93 points below the industry, but its operating margin is only 1.00 point below. Operating expenses as a percent of sales are lower for Datac (6.78% vs. 7.71%), so the shortfall comes from higher COGS. Interest and asset turnover do not affect operating margin.
+
+11. A
+Datac's current ratio (1.20 vs. 0.51) and quick ratio (1.07 vs. 0.33) are both higher. Inventory is excluded from the quick ratio, so it cannot explain the higher quick ratio.
+
+12. A
+ROA = net margin × total asset turnover. Datac: 3.00% × 0.65 = 1.95%. Industry: 4.51% × 1.10 = 4.96%. Datac's higher ROE comes from leverage, not asset returns.
+
+13. C
+ROA = net margin × total asset turnover = 0.08 × (15 / 10) = 0.12. To reach an ROE of 0.36, the equity multiplier must be 0.36 / 0.12 = 3. Any lower debt ratio gives a lower ROE.
+
+14. D
+AR turnover = 360 / 30 = 12. Credit sales = 12 × 150 = $1,800 million. Total sales = 1,800 / 0.75 = $2,400 million.
+
+15. C
+A 45% gross margin means COGS = 55% of sales = 0.55 × 5,000,000 = $2,750,000.
+
+16. A
+Collecting receivables swaps one quick asset (AR) for another (cash), so the ratio is unchanged. Buying inventory with cash lowers quick assets; issuing long-term debt and selling inventory for cash both raise quick assets.
+
+17. C
+ROE = ROA × equity multiplier. A higher debt ratio means a higher equity multiplier, so with equal ROE, Firm X's ROA must be lower. It could be lower because of margin, turnover, or both, so neither A nor D must be true.
+
+18. B
+Current assets are spontaneous: 20 × 1.25 = $25mm. Fixed assets = 90 + 30 = $120mm. Total assets = $145mm.
+
+19. C
+Sales = $125mm. Net income = 125 × 6% = $7.5mm. Addition to RE = 7.5 × 0.70 = $5.25mm. RE = 30 + 5.25 = $35.25mm.
+
+20. A
+Financing without DFN: AP 12.5 (spontaneous); notes payable 20, long-term liabilities 30, common stock 20 (unchanged); RE 35.25. Total = 117.75. DFN = 145 − 117.75 = $27.25mm.
+
+21. any
+Stretch question. Target liabilities = 0.55 × 50 = $27.5 million, so new debt = 27.5 − 26 = $1.5 million. The rest of the DFN comes from new stock: 4 − 1.5 = $2.5 million. (Check: equity = 20 + 2.5 = 22.5, which is 45% of 50.) Choice B (4 × 0.45) is the common mistake of splitting only the DFN.
+
+22. B
+Equity multiplier = 1 / (1 − 0.60) = 2.5. ROE = 0.05 × 1.0 × 2.5 = 0.125. g = 0.125 × 0.40 = 5%, below the 10% target.
+
+23. D
+Retaining more earnings raises retained earnings, an internal source of funds, which lowers DFN. Each of the other choices increases DFN.
+
+24. C
+g = net margin × asset turnover × equity multiplier × retention. A higher debt ratio raises the equity multiplier and therefore g. Each of the other choices lowers g.
+
+25. A
+Current assets $400,000 plus fixed assets $300,000 = $700,000 (total financing need). Financing in place = accounts payable of $120,000 plus notes payable $130,000 plus long-term debt $150,000 plus owners' equity $200,000 = $600,000. DFN = total financing need – total financing in place = $700,000 - $600,000 = $100,000.
+
+
+===== 4. Updated formula sheet =====
+Source file: Formula Sheet Updated.pdf
+
+FIN 201 | Updated formula sheet
+
+Notation: ^ denotes a power, _ indicates a subscript, and sum(i=1..n, expression) adds the expression over the indicated range.
+
+Chapter 3
+Current Ratio = Current Assets / Current Liabilities
+Quick Ratio = (Current Assets − Inventory) / Current Liabilities
+Average Collection Period = Accounts Receivable / (Daily Credit Sales)
+Accounts Receivable Turnover = Credit Sales / Accounts Receivable
+Inventory Turnover = COGS / Inventory
+Total Asset Turnover = Sales / Total Assets
+Fixed Asset Turnover = Sales / Fixed Assets
+OIROI = Operating Income / Total Assets
+Times Interest Earned = EBIT / Interest Expense
+Debt Ratio = Total Debt / Total Assets
+Return on Assets = Net Income / Total Assets
+Return on Equity = Net Income / Total Equity = Net Margin × Tot. Asset Turnover × Leverage Multiplier
+Gross Margin = Gross Profit / Sales
+Operating Margin = EBIT / Sales
+Net Margin = Net Income / Sales
+Leverage (Equity) Multiplier = Total Assets / Total Equity
+Free Cash Flow to Firm = EBIT − Tax Expense + Depreciation − CapEx − Increase in NWC
+Free Cash Flow to Equity = NI + Depreciation − CapEx − Increase in NWC + Increase in LTD
+Net Working Capital = Current Assets − Current Liabilities
+Costly Capital = All interest-bearing Debt + Total Equity
+Economic Value Added = NOPAT − WACC × Costly Capital
+Return on Invested Capital = NOPAT / Costly Capital
+Net Operating Profit After Tax = EBIT × (1 − t)
+  t = tax rate
+
+Chapter 4
+New Retained Earnings = Old RE + Net Income − Dividends = Old RE + Proj. Sales × Net Margin × (1 − Payout Ratio)
+Earnings Per Share = Net Income / # of Shares Outstanding
+Dividends Per Share = Dividends / # of Shares Outstanding
+Discretionary Financing Needed = Proj. Total Assets − (Proj. Total Liabilities + Proj. Total Equity)
+Sustainable Growth Rate = ROE × (1 − Payout Ratio)
+Payout Ratio = Dividends / Net Income
+Retention Ratio (aka Plowback) = 1 − Payout Ratio
+
+Chapter 5
+Future Value – Lump Sum = PV × (1 + i)^n
+  n = # of compounding periods
+Future Value – Ordinary Annuity = PMT × [(1 + i)^n − 1] / i
+  i = interest
+Present Value – Lump Sum = FV / (1 + i)^n
+Present Value – Ordinary Annuity = PMT × [1 − 1/(1 + i)^n] / i
+PV of a Perpetuity = PMT / i
+Effective Yield = (1 + i/m)^m − 1
+  m = # of compounding per year
+
+Chapter 7
+Preferred Stock Valuation = D / k_PS
+  k_PS = Cost of Preferred Stock
+Gordon Growth Model = D_1 / (k_CS − g)
+  k_CS = Cost of Common Stock
+
+Chapter 8
+Annualized Return = [(P_1 − P_0 + CFs) / P_0] × (360 / Holding Period)
+Expected Return w/ Probability and Return = sum(i=1..n, p_i × R_i) = p_1 × R_1 + p_2 × R_2 + p_3 × R_3 + … + p_n × R_n
+  p_i = Probability of ith Condition; R_i = Return of ith Condition
+Expected Return w/ n-size sample = sum(i=1..n, R_i) / n = (R_1 + R_2 + R_3 + … + R_n) / n
+Standard Deviation w/ Probability and Return = √[sum(i=1..n, (R_i − R_mean)^2 × P_i)] = √[(R_1 − R_mean)^2 × P_1 + (R_2 − R_mean)^2 × P_2 + … + (R_n − R_mean)^2 × P_n]
+Standard Deviation w/ n-size sample = √[sum(i=1..n, (R_i − R_mean)^2) / (n − 1)] = √{[(R_1 − R_mean)^2 + (R_2 − R_mean)^2 + … + (R_n − R_mean)^2] / (n − 1)}
+  R_mean = expected return
+Capital Asset Pricing Model = R_i = R_rf + β(R_m − R_rf)
+
+Chapter 9
+Weighted Average Cost of Capital = WACC = (C/V)k_cs + (P/V)k_ps + (D/V)k_d(1 − t)
+  C = market value of common stock, P = market value of preferred stock, D = market value of debt, V = C + P + D, k_cs = cost of common stock, k_ps = cost of preferred stock, k_d = cost of debt, t = tax rate
+After-Tax Cost of Debt = k_d × (1 − t)
+  k_d = before-tax cost of debt, t = tax rate
+Cost of New Preferred Stock = D / (P − F)
+  D = annual dividend, P = price per share, F = flotation cost per share
+Cost of New Common Stock = D_1 / [P_0 × (1 − f)] + g
+  f = flotation cost as a % of price, g = constant growth rate
+
+Chapter 10
+Degree of Operating Leverage = % change in EBIT / % change in Sales = (Sales − VC) / EBIT
+  VC = Variable cost
+Degree of Financial Leverage = % change in EPS / % change in EBIT = EBIT / (EBIT − Interest Exp)
+Degree of Combined Leverage = % change in EPS / % change in Sales = (Sales − VC) / (EBIT − Interest Exp)
+Breakeven = Total Fixed Costs / $ Unit Contribution Margin
+
+Chapter 11
+Net Present Value = NPV = sum(t=1..T, CF_t / (1 + k)^t) − IO
+  IO = Initial outlay; CF_t = Cash Flow at time t
+Profitability Index = PI = [sum(t=1..T, CF_t / (1 + k)^t)] / IO
+  k = Discount rate
+Internal Rate of Return = IO = sum(t=1..T, CF_t / (1 + IRR)^t)
+
+Chapter 12
+Straight Line Depreciation = (Depreciable Assets − Salvage Value) / Life
+
+Chapter 13
+Value of the Firm = sum(t=1..T, FCFF_t / (1 + WACC)^t)
+  t = time
+Value of the Firm – Constant Growth = FCFF_1 / (WACC − g), where FCFF_1 = FCFF_0 × (1 + g)
+  g = constant growth rate
+Value of the Equity of the Firm = sum(t=1..T, FCFE_t / (1 + k_e)^t)
+  k_e = Cost of equity
+Valuation Multiples
+  P/E Ratio = Price / Earnings
+  EBITDA Multiple = Price / EBITDA
+
+
+===== 5. Time value of money primer =====
+Source file: Fin 201 TVM Primer.pdf
+
+Page 1
+
+Time Value of Money Primer
+Table of Contents
+1. Input Variables and Signs   p. 2 Describes how to determine whether you should make each variable negative or positive
+2. Compounding Periods   p. 3 Explains how to adjust input and output variables with various compounding periods
+a. Input Variables   p. 3
+b. Output Variable   p. 4
+3. Ordinary Annuity vs. Annuity Due   p. 5 Walks through the difference between ordinary annuities and annuities due
+4. Is Perpetuity “Begin” or “End”?   p. 7 Explains the basic assumption of perpetuity and some adjustments when needed
+5. The Beast: Deferred Annuity   p. 8 Describes different types of deferred annuities
+a. Deferred Annuity with End Mode   p. 8
+b. Deferred Annuity with Begin Mode   p. 9
+c. Deferred Annuity with Forever Payments   p. 10
+6. Effective Yield   p. 14 Helps gain a greater understanding of effective yields
+
+
+Page 2
+
+Time Value of Money Primer When you apply Time Value of Money to find the present value, the future value, the rate, the number of periods, or the payment per period, there are a few things that may be confusing or perhaps even frustrating. This primer was made to help you understand the mechanics of TVM to alleviate the aforementioned confusion or frustration.
+
+1. Input variables and signs While sitting in the TVM lecture, you heard that the present value and future value have to have a different sign – if the present value is negative, then the future value has to be positive or vice versa. You may have wondered when the present value should be positive and when it should be negative. For lump sums, it really doesn’t matter, as long as you keep it straight in your head. One straightforward convention is to imagine yourself as the investor. When you input values, you can think of whether the cash is flowing out of your hands or flowing into your hands. For example, if you are depositing money in an investment account, then the cash is flowing out of your hands; thus you would put a negative sign. Alternatively, if you are taking a loan then you are receiving cash; thus you would put a positive sign. Let’s apply this logic with two examples:
+
+Example 1.1: Arnold just received a tax return of $10,000 and he is thinking of investing all of the tax return today into an account that gives him an average annual return of 8%. If he wants $500,000 by the time he pulls the money out, how many years does he have to keep the $10,000 in the account?
+
+Solution 1.1: First of all, what is the value you are looking for? You want the number of years which is N in your calculator. Let’s draw a time line: How many years? Now, you want to input the other 4 variables to find the 5th. He is investing $10,000 today, which is the cash outflow from his hands. So, you will put NEGATIVE 10,000 in PV. I is 8%, and then FV is POSITIVE 500,000 since he will receive that amount in the future. Of course, there is no annuity (no payment) so your PMT is 0. Plug these numbers into your calculator, you should get 50.8 years.
+
+[Timeline note added for text readers] Today, invest $10,000. At year N, receive $500,000. No payments occur in between.
+
+
+Page 3
+
+Example 1.2: Your parents lend you $10,000 today, so that you can get an apartment and settle down to start a new job. Your parents told you that you would need to make annual payments over the next three years to payback the $10,000. They mentioned that they will charge a 5% interest rate as well so you don’t feel guilty taking the loan – what great parents. Given the information, what will your annual payments be in order to pay your parents back?
+
+Solution 1.2: Again, first you want to identify what you are looking for. In this case, you are looking for your annual payment, which is the PMT in your calculator. In the cash flow timeline, it looks like this: Since you borrow $10,000 from your parents today, which is a cash inflow to you, you input POSITIVE $10,000 as your PV. You will pay it back over the next three years; thus your N is 3 with I (interest) of 5%. Your FV should be 0 since you pay it back in 3 years. The PMT comes out to be -$3,672.09 so your annual payment is $3,672.09.
+
+2. Compounding Period Paying attention to the compounding period when you solve TVM problems is critical. If you do not adjust for the compounding period, you will miss the problems. The only variables affected by the compounding period are I, N and possibly PMT (depending on how the payments are given). The following discussion is broken into two subtopics (i.e., input variables and an output variable).
+
+a. Input Variables First of all, in our class, always leave P/Y and C/Y set to 1. Other teachers or classes may tell you to change these, but for our class, do not, or the following instructions won’t work. Oftentimes (not all the time), discount rates are given in annual percentages. When you input the discount rate into your calculator, you have to divide the rate by the number of compounding periods per year. For example, if the discount rate is 12% with semi-annual compounding, your I should be 12%/2 = 6%; if it is quarterly compounding, then your I should be 12%/4 = 3%; and if monthly, then your I is 12%/12 = 1%.
+
+[Timeline note added for text readers] Today, borrow $10,000. Pay $3,672.09 at the end of years 1, 2 and 3.
+
+
+Page 4
+
+If you adjust the I in your calculator, then you have to adjust N to have the same “unit” (e.g., months, quarters, etc.). Let’s say you are putting some money in an account for 10 years. If the account has monthly compounding, then you should have N = 10 X 12 = 120 months. If it compounds quarterly, then N = 10 X 4 = 40 quarters. Finally if it compounds semi-annually, then N = 10 X 2 = 20 semi-annual periods. As mentioned, PMT may be affected by compounding periods. The only thing you need to check is if the payment has the same “units” as I and N.
+
+In other words, if the rate has monthly compounding, then make sure that your PMT is a monthly payment as well.
+
+b. Output Variable Now, let’s talk about if you are looking for either I or N on your calculator. When we talked about these two variables as inputs, we made sure both I and N had the same units (e.g., monthly/quarterly/semi-annually) to account for the compounding effects. In order to find how many years N equals or what the annual interest rate is, you will do the opposite of what you did for the input variables. When you find I on your calculator with N being multiplied by the number of compounding periods, the I you find is not the annual rate. If it is monthly compounding, then I is a monthly rate; if quarterly compounding, then I is a quarterly rate; if semi-annually compounding, then I is a semi-annual rate. Therefore, you have to multiply I by 2, 4, or 12, respectively for semi-annual, quarterly, or monthly compounding to annualize your I. Now when you find N with I divided by the number of compounding periods, the N you find is the number of years multiplied by the number of compounding periods per year. For example, if you put the monthly rate in your I, then the N you find is the number of months. Thus you have to divide N by the number of compounding periods per year to find the length of tie in years. For example, say you calculate N = 120. If you have monthly compounding, then 120/12 = 10 years; quarterly is 120/4 = 30 years; and semi-annual is 120/2 = 60 years. Does this mean the questions on the exams always ask you “how many years?” The answer is NO. Read the question carefully so you answer with the right units.
+
+The bottom line is pay attention to what the questions is asking and what information is given. Here are some examples:
+
+Example 2.1: Arnold decides to put $1,000 a month into an account that gives him an annual rate of 8%. If he keeps depositing money every month to achieve his goal of saving $1,000,000, how many years will it take?
+
+Solution 2.1: As always, ask yourself what are you looking for? In this case, you are looking for the number of years, which will be N in your calculator. You put negative 1,000 in PMT since it
+
+
+Page 5
+
+is your monthly deposit, which is a cash outflow from your hands. Your I is NOT 8% (because it is an annual rate); because it is a monthly deposit, we assume that it will be compounded monthly. So your I = 8%/12 = 0.6667%. FV is 1,000,000 and PV is 0. When you solve for N, you should get 306.55 which is the number of MONTHS. Since the question is asking for number of YEARS, you take 306.5496/12 = 25.55 years.
+
+Example 2.2: You just started your new job and you made a goal to save $500 a month for the next 40 years until you retire. You will put the entire monthly deposit into an account that gives you a 12% annual return. After 40 years, how much will you have?
+
+Solution 2.2: Ask yourself what are you looking for in this problem? You are looking for how much you can pull out of the account after 40 years, which is FV on your calculator. 500 is your monthly deposit, so input negative 500 for PMT. Your N = 40 X 12 = 480 months, I = 12%/12 = 1%, and PV = 0. Then solve for FV, which equals $5,882,386.
+
+3. Ordinary Annuity vs. Annuity Due One of the questions often asked by students is, “How can I know if I should use End or Begin Mode?” With an ordinary annuity, the payment starts one period after “today” while the first payment of an annuity due starts “today”. Here is the visual representation of the difference between an ordinary annuity and an annuity due. The key is to pay attention to when the payment starts. Here are a few examples.
+
+[Timeline note added for text readers] For N payments, an ordinary annuity pays at times 1 through N. An annuity due pays at times 0 through N − 1.
+
+
+Page 6
+
+Example 3.1: Arnold just purchased a house and took a $200,000 mortgage at 3.6%. He will make a monthly payment starting at the end of the month. If his mortgage is for 15 years, then what is his monthly payment?
+
+Solution 3.1: In the problem, it says that he will start paying at the end of the month. So that means you should use the end mode.
+
+Now which of the 5 variables are you looking for? You are looking for the monthly payment, which is PMT on your calculator. Arnold financed a total of $200,000 which means he took a loan. Thus PV is positive 200,000. The mortgage rate is 3.6% (normally shown as an annual rate), so I is 3.6%/12 = 0.3%. N is 15 X 12 = 180 months. Again, your payment is monthly, so you want to make N and I monthly. FV is 0 since he should have paid the loan back in 15 years. The answer will be $1,439.61.
+
+Example 3.2: Arnold just purchased a house with a $200,000 mortgage at 3.6%. He will make a monthly payment starting today. If his mortgage is for 15 years, then what is his monthly payment?
+
+Solution 3.2: In the problem, it says that he will start paying today. So this means you should use the begin mode.
+
+[Timeline note added for text readers] The 180 payments start at month 1 in Example 3.1 and at month 0 in Example 3.2.
+
+
+Page 7
+
+Now which of the 5 variables are you looking for? You are looking for the monthly payment, which is PMT in your calculator. Arnold financed a total of $200,000 which means he took out a loan. Thus PV is positive 200,000. The mortgage rate is 3.6% (normally shown as an annual rate), so I is 3.6%/12 = 0.3%. N is 15 X 12 = 180 months. Again, your payment is monthly, so you want to make N and I monthly. FV is 0 since he should have paid back the loan in 15 years. The answer will be $1,435.30.
+
+4. Is Perpetuity “Begin” or “End”? A perpetuity is a special type of an ordinary annuity. The difference is whereas an ordinary annuity has payments for a certain period of time, a perpetuity has payments that go on forever (a celestial annuity). As indicated in the text, in order to find the present value of a perpetuity, you divide the payment amount by the rate (in decimal format). Here is an example.
+
+Example 4.1: If you are setting up a perpetual educational fund that pays a student $40,000 a year forever starting a year from now, and if you estimate that the average future interest rate is 10%, how much do you have to put aside today?
+
+Solution 4.1: PV_perpetuity = PMT/Rate = 40,000/0.1 = $400,000
+
+What if the payment starts today rather than one period after today? As mentioned earlier, the perpetuity equation assumes that the payment is received one period after today. How do you account for one extra payment given today then? Ask yourself, if the payment is given today, do you have to discount the payment by the discount rate? If so, by how many periods? Well, if you receive money today, then there is no compound/discount effect (it is already at present value). Therefore, if the payment starts today and the payments are given forever, you can find the present value of a perpetuity by taking the perpetuity formula and adding one payment to it. Let’s look at an example of this situation below.
+
+
+Page 8
+
+Example 4.2: If you are setting a perpetual educational fund that pays a student $40,000 a year forever starting today, and if you estimate that the average future interest rate is 10%, how much do you have to put aside today?
+
+Solution 4.2: PV_perpetuity = PMT/Rate = 40,000/0.1 + $40,000 = $440,000
+
+5. The Beast: Deferred Annuity Oftentimes, students have a hard time understanding how to find the present value of a deferred annuity. Many understand that you have to take two steps to find the present value, but the second step of the process can be a bit confusing. This is often because students are not sure what the N should be for the second step.
+
+a. Deferred Annuity with End Mode Let’s think about an ordinary annuity problem where you are going to receive $5,000 a year for 4 years starting a year from now. Additionally, you will receive another $3,000 in 4 years. If your discount rate is 10%, what is the present value of the future cash flows?
+
+In this problem, you will input 5,000 as PMT, 3,000 as FV, 4 as N and 10% as I. Put your calculator in end mode and solve for PV. You will get a present value of $17,898.37. Now let’s defer the first payment of $5,000 by 4 years.
+
+In other words, you are going to receive $5,000 a year for 4 years starting in 5 years. Additionally, you will receive another $3,000 in 8 years. If your discount rate is 10%, what is the present value of the future cash flows?
+
+Before we work on this problem, let’s draw the diagram of cash flows. The left side shows the diagram of the first example with the normal ordinary annuity. PV represents the value you are looking for, PMT is $5,000 and FV is $3,000. Now, go to the right side of the diagram, which is the deferred annuity. The annuity is deferred by 4 years (in the red box).
+
+[Timeline note added for text readers] End mode. Original payments occur at years 1–4, with $3,000 extra in year 4. Deferred payments occur at years 5–8, with $3,000 extra in year 8.
+
+
+Page 9
+
+In other words, if you find the present value as you did for the normal ordinary annuity problem, your PV of $17,898.37 is now the value at the end of Year 4 (where italicized PV is in the red box). In order to find the value today, what is the next step? First, you know that $17,898.37 is the FV since that is the value at the end of Year 4. I is still 10%. How about N? Since $17,898.37 is the value at the end of Year 4 (which is one year before the first payment is given), you set N equal to 4. Since there is no payment between today and the end of Year 4, PMT is 0. The present value or today’s value of the future cash flows is $12,224.83.
+
+The bottom line is that if you face a deferred annuity problem and you use the end mode to find the value today, the N you input in your calculator in the second step of the problem is one period before the first payment is given in the ordinary annuity.
+
+b. Deferred Annuity with Begin Mode Start with a normal annuity due problem where you are going to receive $5,000 a year for 4 years starting today. Additionally, you will receive another $3,000 in 4 years. If your discount rate is 10%, what is the present value of the future cash flows?
+
+In this problem, you will input 5,000 as PMT, 3,000 as FV, 4 as N and 10% as I. Have your calculator set to begin mode. You solve for PV, which is $19,483.30. Now let’s defer the first payment of $5,000 by 4 years.
+
+In other words, you are going to receive $5,000 a year for 4 years starting in 4 years. Additionally, you will receive another $3,000 in 8 years. If your discount rate is 10%, what is the present value of the future cash flows?
+
+Before we work on this problem, let’s draw the diagram of cash flows. The left side shows the diagram of the first example with a normal annuity due. PV represents the value you are looking for, PMT is $5,000 and FV is $3,000. Now, go to the right of the arrow, which is the deferred annuity. The annuity is deferred by 4 years (in the red box).
+
+In other words, if you find the present value as you did for the normal annuity due problem, your PV of $19,483.30 is the value at the beginning of 5th year or the end of 4th year(where italicized PV is). In order to find the value today, what is your next step? First, you know that $19,483.30 is the FV since it is the value at the end of 4th year. I is still 10%. How about N? Since $19,483.30 is the value at the end of 4th year (which is the year the first payment is given), you set N equal to 4. Since there is no payment between today and the end of 4th year, PMT is 0. The present value or today’s value of the future cash flows is $13,307.36.
+
+[Timeline note added for text readers] Begin mode. Original payments occur at years 0–3, with $3,000 in year 4. Deferred payments occur at years 4–7, with $3,000 in year 8.
+
+
+Page 10
+
+What should you take home from this? If you face a deferred annuity problem and you use the begin mode to find the value today, the N you input in your calculator in the second step, unlike the ordinary deferred annuity, is the period when the first payment is given.
+
+c. Deferred Annuity with Forever Payments Consider a normal perpetuity problem where you receive $5,000 a year forever. If your discount rate is 10%, what is the present value of the future cash flows?
+
+In this problem, you use the perpetuity equation which is PV_perpetuity = PMT/I = 5,000/0.10 = $50,000. Remember that the assumption of the perpetuity formula is that the first payment is given one period after today (or the end of this period). Now let’s defer the first payment of $5,000 by 4 years.
+
+In other words, you are going to receive $5,000 a year forever. If your discount rate is 10%, what is the present value of the future cash flows?
+
+Before we work on this problem, let’s draw the diagram of cash flows again. The left side shows the diagram of the first example with the normal perpetuity. PV represents the value you are looking for and PMT is $5,000. Now, go to the right side, which is the deferred annuity. The annuity is deferred by 4 years (in the red box).
+
+In other words, if you find the present value as you did for the normal perpetuity problem, your PV of $50,000 is the value at the end of Year 4 (where the italicized PV is). In order to find the value today, what do you do? First, you know that $50,000 is the FV since that is the value at the end of Year 4. I is still 10%. How about N? Since $50,000 is the value at the end of Year 4 (which is the year the first payment is given), you set N equal to 4. Since there is no payment between today and the end of Year 4, PMT is 0. The present value or today’s value of the future cash flows is $34,150.67. So the perpetuity is similar to the ordinary annuity in that you discount the second step one period less than when the first PMT flows.
+
+[Timeline note added for text readers] The four-year delay moves the first end-of-year payment from year 1 to year 5. The $50,000 perpetuity value sits at year 4, one period earlier. The page also calls year 4 the first payment year, which conflicts with this timing.
+
+
+Page 11
+
+Let’s apply the knowledge into some example problems:
+
+Example 5.1: You have a son (Toshi) who just turned 16. Toshi is a worthy priesthood holder and a young man who is planning to go on a mission in 2 years. You as a parent want to pay his mission fund, which is $400 a month due at the beginning of each month for 2 years. If you are depositing a lump sum into an account with an 8% annual return compounded monthly, how much do you have to deposit today? If you make a monthly deposit for the next two years at the beginning of the month starting today, how much is that monthly deposit?
+
+Solution 5.1: Let’s draw a cash flow diagram.
+
+Step 1 is discounting back the $400 payments for the mission fund during Toshi’s mission. Let’s use begin mode since the mission fund is due at the beginning of each month. Since we use begin mode, you will discount twenty-four $400 payments back to the date Toshi leaves on his mission (2 years from now). Your N = 24, I = 8%/12 = 0.6667%, PMT = -400, and FV = 0. You get PV = $8,903.18 (which is the total deposit that needs to be in the account at the beginning of his mission.)
+
+Step 2 is to discount the PV to find either the lump sum or the monthly deposit. Since we used begin mode in Step 1, the PV is 24 months away from today. If you are looking for a lump sum to deposit today, your FV = 8,903.18, N = 24, I = 8%/12 = 0.6667%, and PMT = 0. Solve for PV = $7,590.82. If you are looking for the monthly deposit assuming the deposit starts today for 24 months, then your FV = 8,903.18, N = 24, I = 8%/12 = 0.6667%, and PV = 0. Solve for PMT = - $341.04. (Keep the calculator in begin mode)
+
+[Timeline note added for text readers] Deposits start at month 0 and run through month 23. The 24 mission payments start at month 24 and run through month 47.
+
+
+Page 12
+
+Example 5.2: Now you are thinking you love missionaries and you want to support missionaries forever; thus you decided to make your own perpetual missionary fund which contributes $400 a month to the Church forever. You decided to start contributing when Toshi starts going on his mission in 2 years and the first contribution is made when Toshi leaves for the MTC. Given this information, how much do you have to put in an account today? Assume that the rate is 8% forever.
+
+Solution 5.2: Let’s draw a cash flow diagram.
+
+Step 1 is discounting the $400 monthly mission fund payment by the perpetuity equation since $400 will be paid forever. The perpetuity equation says that PV_perpetuity = PMT/Rate. Two tweaks you have to remember are that you have to make the rate monthly since the payment of $400 is monthly. Also, remember the $400 is paid at the beginning of each month. 8%/12 = 0.6667%, so PV_perpetuity = 400/0.006667 + 400= $60,400.
+
+Step 2 is you have to discount $60,400 back to today. Now $60,400 is the value at which point? In 23 months? 24 months? Or 25 months? Since you used the perpetuity formula and added $400, the $60,400 is the value 24 months from now. So your FV = 60,400, N= 24, I = 8%/12 and PMT = 0. Solve for PV = $51,496.82 Alternate Solution: In Step 1, you can simply take the perpetuity formula without adding $400 to the result of the formula. If that is the case, the present value you find with the perpetuity formula is the value 23 months from now. Therefore, you have to adjust your N in the second step. The keystrokes are FV = 60,000, N= 23, I = 8%/12 and PMT = 0. Solve for PV = $51,496.82.
+
+[Timeline note added for text readers] The first $400 contribution occurs at month 24. Value the fund at month 23 before that payment or at month 24 including the immediate payment.
+
+
+Page 13
+
+Example 5.3: You just turned 25 and you are thinking about your life after you retire at the age of 65. You are estimating that you will live until you are 80 years old. You already have set retirement plans for your living. However, you are thinking it will be nice to have an extra $1000 a month at the end of each month after you retire. You can use $1,000 to travel or for birthday/Christmas presents for the family or maybe even a gym membership. You want to start saving for the extra $1,000 every month at the end of each month starting a month from today. Your account gives you 12% return a year until you pull money out of the account. How much do you have to save a month?
+
+Solution 5.3: Let’s draw a cash flow diagram. 40 yrs = 480 months 15 yrs = 180 months The first step is to discount the $1,000 annuity back. Since you will have $1,000 a month at the end of each month for 15 years, let’s use end mode. Your PMT = 1000 which is the monthly payment you will receive. The monthly rate is I = 12%/12 = 1%. You have 15 years and 12 months a year so N = 15X12 = 180, and FV = 0 since there is no lump sum at the end. Solve for PV = -83,321.66. At what period is this $83,321.66? Since you used end mode and the first $1,000 starts a month after your birthday, $83,321.66 is the value on your 65th birthday (a month before the first payment of $1,000 is given). Thus for your second step, your FV = 83,321.66, N = 40X12 = 480, I = 12%/12 = 1%, and PV = 0 with end mode since you are contributing at the end of each month starting a month from now. Solve for PMT = $7.08.
+
+[Timeline note added for text readers] Save at the end of months 1–480. The 180 retirement payments of $1,000 begin at month 481.
+
+
+Page 14
+
+6. Effective Yield Many students know how to calculate the effective yield after reading the textbook and attending the lecture, which is: 
+Effective Yield = (1 + r/m)^m − 1
+
+
+However some students may not be sure what the effective yield is and why this calculation works. Let’s think of an example. Today, you deposit $100 into a bank account that gives you annual rate of 12% compounded monthly. How much will you have in one year? When some read this, they may think that it should be $112 since the interest is 12% of $100. However, this is not correct because of monthly compounding. If the interest is compounded, you have to first divide the annual rate by the number of compounding periods. In this case, with an annual rate of 12% and the number of compounding periods of 12 (since it is monthly), your monthly rate is 1% (12%/12). If today is January 1st, then by January 31 you should have:
+Balance on Jan 31 = previous balance × (1 + Monthly Rate) = $100 X 1.01 = $101.00
+
+How about the balance on February 28? Since your principal is $100, should another $1 be simply added to the balance on January 31? The answer is NO. The interest in February occurs on not only the principal of $100, but also the interest earned previously which is $1. Thus the balance on February 28 is:
+Balance on Feb 28 = previous balance × (1 + Monthly Rate) = $101 X 1.01 = $102.01
+
+If we break down the formula a bit, you know that $ in the account in February is calculated by principal times (1+monthly rate), so the balance on February 28 is also defined as:
+Balance on Feb 28 = Principal × (1 + Monthly Rate) × (1 + Monthly Rate) = Principal × (1 + Monthly Rate)^2 = $100 × 1.01^2 = $102.01
+
+Can you see that the exponent of (1+Monthly Rate) is 2 since you have to calculate the interest once each month for 2 months? Then what is the balance on Dec 31, 12 months after you deposit? Since you have to calculate the interest once each month for 12 months, your calculation is:
+Balance on Dec 31 = Principal × (1 + Monthly Rate)^12 = $100 × 1.01^12 = $112.68 Which is the effective yield equation for this problem. Your $100 deposited at the beginning of the year earned a total interest of $12.68 instead of $12, or 12.68% of the principal instead of 12% of the principal.
+
+In other words, the annual interest of 12% compounded monthly is equivalent to the annual interest of 12.68% compounded annually. Hopefully this illustration helps us see the intuition behind the effective yield. It is the actual annual gain percentage on the principal given the power of compounding.

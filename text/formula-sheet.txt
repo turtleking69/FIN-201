@@ -1,0 +1,103 @@
+FIN 201 | Updated formula sheet
+
+Notation: ^ denotes a power, _ indicates a subscript, and sum(i=1..n, expression) adds the expression over the indicated range.
+
+Chapter 3
+Current Ratio = Current Assets / Current Liabilities
+Quick Ratio = (Current Assets − Inventory) / Current Liabilities
+Average Collection Period = Accounts Receivable / (Daily Credit Sales)
+Accounts Receivable Turnover = Credit Sales / Accounts Receivable
+Inventory Turnover = COGS / Inventory
+Total Asset Turnover = Sales / Total Assets
+Fixed Asset Turnover = Sales / Fixed Assets
+OIROI = Operating Income / Total Assets
+Times Interest Earned = EBIT / Interest Expense
+Debt Ratio = Total Debt / Total Assets
+Return on Assets = Net Income / Total Assets
+Return on Equity = Net Income / Total Equity = Net Margin × Tot. Asset Turnover × Leverage Multiplier
+Gross Margin = Gross Profit / Sales
+Operating Margin = EBIT / Sales
+Net Margin = Net Income / Sales
+Leverage (Equity) Multiplier = Total Assets / Total Equity
+Free Cash Flow to Firm = EBIT − Tax Expense + Depreciation − CapEx − Increase in NWC
+Free Cash Flow to Equity = NI + Depreciation − CapEx − Increase in NWC + Increase in LTD
+Net Working Capital = Current Assets − Current Liabilities
+Costly Capital = All interest-bearing Debt + Total Equity
+Economic Value Added = NOPAT − WACC × Costly Capital
+Return on Invested Capital = NOPAT / Costly Capital
+Net Operating Profit After Tax = EBIT × (1 − t)
+  t = tax rate
+
+Chapter 4
+New Retained Earnings = Old RE + Net Income − Dividends = Old RE + Proj. Sales × Net Margin × (1 − Payout Ratio)
+Earnings Per Share = Net Income / # of Shares Outstanding
+Dividends Per Share = Dividends / # of Shares Outstanding
+Discretionary Financing Needed = Proj. Total Assets − (Proj. Total Liabilities + Proj. Total Equity)
+Sustainable Growth Rate = ROE × (1 − Payout Ratio)
+Payout Ratio = Dividends / Net Income
+Retention Ratio (aka Plowback) = 1 − Payout Ratio
+
+Chapter 5
+Future Value – Lump Sum = PV × (1 + i)^n
+  n = # of compounding periods
+Future Value – Ordinary Annuity = PMT × [(1 + i)^n − 1] / i
+  i = interest
+Present Value – Lump Sum = FV / (1 + i)^n
+Present Value – Ordinary Annuity = PMT × [1 − 1/(1 + i)^n] / i
+PV of a Perpetuity = PMT / i
+Effective Yield = (1 + i/m)^m − 1
+  m = # of compounding per year
+
+Chapter 7
+Preferred Stock Valuation = D / k_PS
+  k_PS = Cost of Preferred Stock
+Gordon Growth Model = D_1 / (k_CS − g)
+  k_CS = Cost of Common Stock
+
+Chapter 8
+Annualized Return = [(P_1 − P_0 + CFs) / P_0] × (360 / Holding Period)
+Expected Return w/ Probability and Return = sum(i=1..n, p_i × R_i) = p_1 × R_1 + p_2 × R_2 + p_3 × R_3 + … + p_n × R_n
+  p_i = Probability of ith Condition; R_i = Return of ith Condition
+Expected Return w/ n-size sample = sum(i=1..n, R_i) / n = (R_1 + R_2 + R_3 + … + R_n) / n
+Standard Deviation w/ Probability and Return = √[sum(i=1..n, (R_i − R_mean)^2 × P_i)] = √[(R_1 − R_mean)^2 × P_1 + (R_2 − R_mean)^2 × P_2 + … + (R_n − R_mean)^2 × P_n]
+Standard Deviation w/ n-size sample = √[sum(i=1..n, (R_i − R_mean)^2) / (n − 1)] = √{[(R_1 − R_mean)^2 + (R_2 − R_mean)^2 + … + (R_n − R_mean)^2] / (n − 1)}
+  R_mean = expected return
+Capital Asset Pricing Model = R_i = R_rf + β(R_m − R_rf)
+
+Chapter 9
+Weighted Average Cost of Capital = WACC = (C/V)k_cs + (P/V)k_ps + (D/V)k_d(1 − t)
+  C = market value of common stock, P = market value of preferred stock, D = market value of debt, V = C + P + D, k_cs = cost of common stock, k_ps = cost of preferred stock, k_d = cost of debt, t = tax rate
+After-Tax Cost of Debt = k_d × (1 − t)
+  k_d = before-tax cost of debt, t = tax rate
+Cost of New Preferred Stock = D / (P − F)
+  D = annual dividend, P = price per share, F = flotation cost per share
+Cost of New Common Stock = D_1 / [P_0 × (1 − f)] + g
+  f = flotation cost as a % of price, g = constant growth rate
+
+Chapter 10
+Degree of Operating Leverage = % change in EBIT / % change in Sales = (Sales − VC) / EBIT
+  VC = Variable cost
+Degree of Financial Leverage = % change in EPS / % change in EBIT = EBIT / (EBIT − Interest Exp)
+Degree of Combined Leverage = % change in EPS / % change in Sales = (Sales − VC) / (EBIT − Interest Exp)
+Breakeven = Total Fixed Costs / $ Unit Contribution Margin
+
+Chapter 11
+Net Present Value = NPV = sum(t=1..T, CF_t / (1 + k)^t) − IO
+  IO = Initial outlay; CF_t = Cash Flow at time t
+Profitability Index = PI = [sum(t=1..T, CF_t / (1 + k)^t)] / IO
+  k = Discount rate
+Internal Rate of Return = IO = sum(t=1..T, CF_t / (1 + IRR)^t)
+
+Chapter 12
+Straight Line Depreciation = (Depreciable Assets − Salvage Value) / Life
+
+Chapter 13
+Value of the Firm = sum(t=1..T, FCFF_t / (1 + WACC)^t)
+  t = time
+Value of the Firm – Constant Growth = FCFF_1 / (WACC − g), where FCFF_1 = FCFF_0 × (1 + g)
+  g = constant growth rate
+Value of the Equity of the Firm = sum(t=1..T, FCFE_t / (1 + k_e)^t)
+  k_e = Cost of equity
+Valuation Multiples
+  P/E Ratio = Price / Earnings
+  EBITDA Multiple = Price / EBITDA

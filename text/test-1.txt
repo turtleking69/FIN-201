@@ -1,0 +1,323 @@
+FIN 201 -- TEST 1 -- FALL 2026 -- ANSWER KEY & SOLUTIONS
+
+1. Twenty-five years ago, you had a balance of $150,000 in your retirement account. Today, after making annual contributions for 25 years, you have $1,200,000 in the same account. If the account earned annual interest of 7.5%, how much did you contribute to the account each year?
+A. $15,446.21
+B. $4,196.21
+C. $12,996.80
+D. $3,903.45
+
+Correct answer: B
+Key idea: The $1,200,000 came from two places: the $150,000 that grew for 25 years, plus your yearly deposits. Take out what the $150,000 grew to, and the rest came from your deposits. On the calculator, enter both: PV = -150,000 and FV = 1,200,000.
+The ending balance is two parts added together: what the $150,000 grew to, plus what the yearly deposits grew to: FV = PV(1+r)^n + PMT[((1+r)^n - 1)/r]
+1,200,000 = 150,000(1.075)^25 + PMT[((1.075)^25 - 1)/0.075]
+1,200,000 = 150,000(6.0983) + PMT(67.9773)
+1,200,000 = 914,745.79 + PMT(67.9773)
+PMT = (1,200,000 - 914,745.79) / 67.9773 = $4,196.21
+Calculator
+N = 25
+I/Y = 7.5
+PV = -150,000 (money you put in is negative)
+FV = 1,200,000
+PMT = ? = -$4,196.21
+Why the other choices are wrong: A ($15,446.21) forgets the $150,000 earned interest. D ($3,903.45) uses BGN mode instead of END.
+
+2. You are about to purchase a new car, which will cost you $52,000 after taxes and fees. You are planning to pay an $8,000 down payment and then take out a six-year auto loan at an APR of 4.2%. You will make a monthly payment for the next six years starting a month from today. How much is your loan payment each month?
+A. $818.30
+B. $689.99
+C. $724.15
+D. $692.40
+E. $765.88
+
+Correct answer: D
+Key idea: You only borrow what you don't pay up front: $52,000 - $8,000 = $44,000. Payments are monthly, so put everything in months: 4.2 / 12 = 0.35 and 6 x 12 = 72.
+Loan amount = $52,000 - $8,000 = $44,000. Monthly rate i = 0.042/12 = 0.0035, n = 72 months.
+PMT = Loan x i / [1 - (1+i)^-n] = 44,000 x 0.0035 / [1 - (1.0035)^-72] = $692.40
+Calculator
+N = 72 (6 years x 12 months)
+I/Y = 0.35 (4.2 / 12)
+PV = 44,000
+FV = 0
+PMT = ? = -$692.40
+Why the other choices are wrong: A ($818.30) borrows the full $52,000 and forgets the $8,000 down payment. B ($689.99) uses BGN mode (first payment today), but the problem says the first payment is one month from today.
+
+3. You are considering using Bill Pay to pay your rent, which is $950 a month due at the beginning of each month starting today. You are going to put a lump sum of money in a savings account today that will cover your rent for a year. If you earn an APR of 3.0% on the account, how much do you have to deposit into the account?
+A. $11,244.93
+B. $11,216.89
+C. $11,067.96
+D. $11,400.00
+E. $11,150.42
+
+Correct answer: A
+Key idea: The clue is "starting today": the first rent payment happens right away. That makes it an annuity due, so put the calculator in BGN mode. Use the monthly rate: 3.0 / 12 = 0.25.
+Rent is paid at the start of each month, beginning today (an annuity due). There are n = 12 payments at a monthly rate of i = 0.03/12 = 0.0025.
+PV (annuity due) = PMT x [1-(1+i)^-n]/i x (1+i) = 950 x [1-(1.0025)^-12]/0.0025 x (1.0025) = $11,244.93
+Calculator (set to BGN mode first, because payments start today; switch back to END afterward)
+N = 12
+I/Y = 0.25 (3.0 / 12)
+PMT = -950
+FV = 0
+PV = ? = $11,244.93
+Why the other choices are wrong: B ($11,216.89) leaves the calculator in END mode, which assumes the first rent payment is a month from now. D ($11,400.00) is just 12 x $950; it ignores the interest the account earns.
+
+4. You recently had a baby girl. You want to help with her college expenses when she goes to college. Your plan is to give her $8,000 a year for 4 years starting 20 years from today. If you are planning to deposit money in an account that earns 5.5%, how much do you have to deposit today?
+A. $9,610.53
+B. $10,139.11
+C. $10,696.76
+D. $9,895.20
+E. $10,320.44
+
+Correct answer: B
+Key idea: Solve in two steps. Step 1: value the four $8,000 payments. The calculator gives that value one year before the first payment, so it is a year-19 amount. Step 2: bring it back to today with N = 19.
+Step 1: find what the four payments are worth at year 19 (one year before the first $8,000):
+PV(year19) = 8,000 x [1-(1.055)^-4]/0.055 = $28,041.20
+Step 2: bring that amount back 19 years to today: PV(today) = 28,041.20 / (1.055)^19 = $10,139.11
+Calculator
+Step 1 (value of the four payments at year 19):
+N = 4
+I/Y = 5.5
+PMT = 8,000
+FV = 0
+PV = ? = -$28,041.20
+Step 2 (value today):
+N = 19
+I/Y = 5.5
+PMT = 0
+FV = 28,041.20
+PV = ? = -$10,139.11
+Why the other choices are wrong: A ($9,610.53) uses N = 20 in Step 2 instead of 19, so it brings the money back one year too far. C ($10,696.76) uses BGN mode in Step 1, but each $8,000 is paid at the end of its year.
+
+5. What is the present value of an annual payment of $72,000 that is received in perpetuity if the discount rate is 6.5%? Assume the first payment comes one year from today.
+A. $1,107,692.31
+B. $1,040,086.67
+C. $480,000
+D. $720,000
+E. none of the above
+
+Correct answer: A
+Key idea: A perpetuity pays forever. The shortcut is payment / rate (C / r). Check: $1,107,692.31 in the bank at 6.5% earns exactly $72,000 a year.
+PV (perpetuity) = C / r = 72,000 / 0.065 = $1,107,692.31
+Why the other choices are wrong: B ($1,040,086.67) discounts one extra year. D ($720,000) uses 10% instead of 6.5%.
+
+6. Calculate the future value of the following cash flows at the end of year four if the discount rate is 6.5%. Assume the cash flows are received at the end of each year.
+
+Year 1 | Year 2 | Year 3 | Year 4
+$4,900 | $5,400 | $5,000 | $3,400
+
+A. $16,912.26
+B. $20,768.77
+C. $18,700.00
+D. $22,118.74
+
+Correct answer: B
+Key idea: Move each amount forward to year 4, then add them up. Each one grows for the years it has left: year 1 grows 3 years, year 2 grows 2, year 3 grows 1, and year 4 doesn't grow.
+FV = 4,900(1.065)^3 + 5,400(1.065)^2 + 5,000(1.065)^1 + 3,400(1.065)^0
+= 5,918.95 + 6,124.82 + 5,325.00 + 3,400.00 = $20,768.77 (rounding may vary slightly)
+Calculator (find the FV of each cash flow separately, then add)
+Year 1 cash flow: N = 3, I/Y = 6.5, PV = -4,900, PMT = 0, FV = ? = $5,918.95
+Year 2 cash flow: N = 2, I/Y = 6.5, PV = -5,400, PMT = 0, FV = ? = $6,124.82
+Year 3 cash flow: N = 1, I/Y = 6.5, PV = -5,000, PMT = 0, FV = ? = $5,325.00
+Year 4 cash flow: already at year 4 = $3,400.00
+Total = 5,918.95 + 6,124.82 + 5,325.00 + 3,400.00 = $20,768.77
+Why the other choices are wrong: C ($18,700.00) ignores interest. D ($22,118.74) grows each amount one year too many. A ($16,912.26) is less than $18,700, which is impossible.
+
+7. What is the effective annual rate if a bank charges you 8.16% compounded monthly?
+A. 8.16%
+B. 8.41%
+C. 8.47%
+D. 8.50%
+
+Correct answer: C
+Key idea: 8.16% is the advertised rate (APR). Because interest is charged monthly, you also pay interest on interest, so the real yearly rate (EAR) is a bit higher. Easy way: grow $100 for 12 months at 0.68% and see what you get.
+EAR = (1 + APR/m)^m - 1 = (1 + 0.0816/12)^12 - 1 = 8.47%
+Calculator (grow $100 for one year at the monthly rate)
+N = 12
+I/Y = 0.68 (8.16 / 12)
+PV = -100
+PMT = 0
+FV = ? = 108.47
+EAR = (108.47 - 100) / 100 = 8.47%
+Why the other choices are wrong: A (8.16%) is just the APR; it doesn't count interest on interest. B (8.41%) charges interest 4 times a year (quarterly) instead of 12. D (8.50%) charges interest nonstop (continuous compounding) instead of monthly.
+
+8. On your tenth birthday, you received $200 which you invested at 3.75% interest, compounded annually. That investment is now worth $3,074. How old are you today? (Round to the nearest year)
+A. Age 74
+B. Age 84
+C. Age 80
+D. Age 70
+
+Correct answer: B
+Key idea: Solve for N (time): N = 74 years. Careful: that is how long the money was invested, not your age. You started at age 10, so 10 + 74 = 84.
+Calculator
+PV = -200
+FV = 3074
+PMT = 0
+I/Y = 3.75
+N = ? = 74
+Age today = 10 + 74 = 84
+Why the other choices are wrong: A (Age 74) is how many years the money was invested. It forgets that you were already 10 years old.
+
+9. A bond with a face value of $1,000 is currently traded at a price of $962.15. If the coupon rate of the bond is 6.5%, which one of the following is the most feasible yield to maturity of the bond?
+A. 6.15%
+B. 6.50%
+C. 6.95%
+D. 5.90%
+
+Correct answer: C
+Key idea: No math needed. A bond priced below $1,000 always has a YTM higher than its coupon rate (above $1,000, it's lower; at exactly $1,000, they're equal). This bond costs $962.15, so the YTM must be above 6.5%, and the only choice above 6.5% is 6.95%.
+
+10. PGP Co. expects to issue a $1,000 face-value bond that matures in 9 years. The annual coupon rate is 8%, and interest payments are expected to be paid semiannually. Similar bonds are currently priced at 102.6% of face value (that is, similar bonds are currently trading for $1,026). Given this information, what is the required return by bondholders?
+A. 7.60%
+B. 7.90%
+C. 3.80%
+D. 3.95%
+E. 7.74%
+
+Correct answer: A
+Key idea: Required return means YTM, so solve for I/Y. Interest is paid twice a year, so use half-years: PMT = 40 and N = 18. The calculator gives a half-year rate, so double it.
+Semiannual coupon = 1,000 x 0.08/2 = $40, n = 18 periods, price = $1,026. Find the half-year rate i that makes this true:
+1,026 = 40 x [1-(1+i)^-18]/i + 1,000(1+i)^-18
+This is too hard to solve by hand, so use the calculator: i = 3.798% per half-year. Double it to get the yearly required return: 2 x 3.798% = 7.60%.
+Calculator
+N = 18 (9 years x 2)
+PV = -1,026
+PMT = 40
+FV = 1,000
+I/Y = ? = 3.798 (semiannual rate)
+Required return = 3.798 x 2 = 7.60%
+Why the other choices are wrong: C (3.80%) forgot to double the half-year rate. E (7.74%) is the effective rate, but bond yields are quoted as the half-year rate x 2.
+
+11. Party Time, Inc. has a 10.5% coupon bond that matures in 13 years. The bond pays interest semiannually. What is the market price of a $1,000 face-value bond if the yield to maturity is 12%?
+A. $903.65
+B. $902.48
+C. $1,585.14
+D. $942.83
+E. $960.59
+
+Correct answer: B
+Key idea: The price is what the coupons plus the $1,000 at the end are worth today. Interest is paid twice a year, so change everything to half-years: PMT = 52.50, I/Y = 6, N = 26.
+Semiannual coupon = 1,000 x 0.105/2 = $52.50, i = 0.12/2 = 6%, n = 26 periods.
+Price = 52.50 x [1-(1.06)^-26]/0.06 + 1,000(1.06)^-26 = $902.48
+Calculator
+N = 26 (13 years x 2)
+I/Y = 6 (12 / 2)
+PMT = 52.50
+FV = 1,000
+PV = ? = -$902.48
+Why the other choices are wrong: A ($903.65) treats the bond as paying once a year. C ($1,585.14) forgets to cut the coupon in half.
+
+12. You purchased a 16-year bond 9 years ago at a yield to maturity of 8.5%. The bond has a face value of $1,000 and a coupon rate of 9.5%, paid semi-annually. If the investors' required rate of return on this bond has stayed the same for 9 years, what is the price of the bond today?
+A. $1,086.59
+B. $1,051.95
+C. $1,062.03
+D. $1,020.44
+
+Correct answer: B
+Key idea: Only count the time that's left: 16 - 9 = 7 years, or 14 half-years. The past doesn't matter. Use the same 8.5% rate (4.25 per half-year).
+Semiannual coupon = 1,000 x 0.095/2 = $47.50, i = 0.085/2 = 4.25%, n = 14.
+Price = 47.50 x [1-(1.0425)^-14]/0.0425 + 1,000(1.0425)^-14 = $1,051.95
+Calculator
+N = 14 (7 years remaining x 2)
+I/Y = 4.25 (8.5 / 2)
+PMT = 47.50
+FV = 1,000
+PV = ? = -$1,051.95
+Why the other choices are wrong: A ($1,086.59) uses all 16 years, as if no time had passed. C ($1,062.03) uses 9 years, which is the time that has already gone by, not the time left.
+
+13. True or false: A bond with a coupon rate that is less than the yield to maturity will be priced at a discount.
+A. True
+B. False
+
+Correct answer: A
+Key idea: If new bonds pay 8% and this one pays only 6%, nobody will pay the full $1,000 for it. Its price drops below $1,000, which is a discount. So the answer is True.
+
+14. Bond A has 16 years to maturity and an annual coupon rate of 5.5%. Bond B has 19 years to maturity and an annual coupon rate of 4.5%. Given this information, which of the following must be true?
+A. If rates increase, Bond A will increase in value more than Bond B
+B. If rates decrease, Bond A will increase in value more than Bond B
+C. If rates increase, Bond B will increase in value more than Bond A
+D. If rates decrease, Bond B will increase in value more than Bond A
+
+Correct answer: D
+Key idea: Bond prices move opposite to rates, so A and C are out. A longer maturity and a lower coupon both make a price move more, and Bond B has both. So when rates fall, Bond B gains more.
+
+15.  A year from now, the expected price of a stock is $178 and the expected dividend is $3.00. If the required rate of return is 10%, what is the appropriate price for the stock today?
+A. $164.55
+B. $179.67
+C. $161.82
+D. $181.00
+
+Correct answer: A
+Key idea: Holding the stock for one year gets you the $3.00 dividend plus the $178 sale price. Add them and bring the total back one year at 10%.
+Formula
+P0 = (D1 + P1) / (1 + r)
+P0 = (3.00 + 178.00) / (1 + 0.10)
+P0 = 181.00 / 1.10 = $164.55
+Calculator
+N = 1
+I/Y = 10
+PMT = 3
+FV = 178
+PV = ? = -$164.55
+Why the other choices are wrong: C ($161.82) forgets the $3.00 dividend. D ($181.00) adds the dividend and the price but forgets to bring the money back to today.
+
+16. A rapidly growing company just paid a dividend of $2.20 a share. For the next three years, the earnings growth rate is projected to be 24% each year, and then 6.5% each year thereafter. If the required rate of return is 9.5%, what is the value of the stock? (answers rounded to nearest dollar)
+A. $112
+B. $115
+C. $122
+D. $95
+
+Correct answer: C
+Key idea: Two parts. Part 1: grow the dividend 24% a year to get D1, D2, and D3. Part 2: the steady-growth formula uses D4 (D3 x 1.065) and gives the stock's value at year 3. Then bring everything back to today.
+D1 = 2.20(1.24) = 2.728, D2 = 2.728(1.24) = 3.383, D3 = 3.383(1.24) = 4.195
+Terminal value (what the stock is worth at year 3): TV3 = D3(1.065)/(0.095-0.065) = 4.195(1.065)/0.03 = $148.91
+PV = 2.728/1.095 + 3.383/1.095^2 + 4.195/1.095^3 + 148.91/1.095^3 = $121.92 ≈ $122
+Calculator (find TV3 with the formula above, then discount each amount)
+D1: N = 1, I/Y = 9.5, PMT = 0, FV = 2.728, PV = ? = -2.49
+D2: N = 2, I/Y = 9.5, PMT = 0, FV = 3.383, PV = ? = -2.82
+D3 + TV3: N = 3, I/Y = 9.5, PMT = 0, FV = 4.195 + 148.91 = 153.10, PV = ? = -116.61
+Value today = 2.49 + 2.82 + 116.61 = $121.92 ≈ $122
+Why the other choices are wrong: A ($112) brings the year-3 value back 4 years instead of 3. B ($115) uses D3 instead of D4 in the constant growth formula.
+
+17. A preferred stock pays an annual dividend of $4.00. If the return required by shareholders is 12% and the company is expecting sales growth of 4.5%, then the price per share for this preferred stock is _______.
+A. $33.33
+B. $53.33
+C. $55.73
+D. $88.89
+
+Correct answer: A
+Key idea: Preferred dividends never change, so Price = Dividend / r. The 4.5% sales growth is a trick; ignore it.
+Preferred dividends stay the same no matter how sales grow, so the price is: P0 = Div/r = $4/.12 = $33.33
+Why the other choices are wrong: B ($53.33) uses the growth formula: $4 / (0.12 - 0.045). C ($55.73) grows the dividend first and then uses the growth formula. D ($88.89) divides by 4.5% instead of 12%. All three wrongly use the sales growth.
+
+18.  The price of Some Co. stock is $54.54; its expected dividend next year is $6.00, and its constant annual growth rate thereafter is 5.0%. What is the required rate of return on the stock?
+A. 16.55%
+B. 16.00%
+C. 11.00%
+D. 17.00%
+E. None of the above
+
+Correct answer: B
+Key idea: Return = dividend yield + growth. Dividend yield = $6.00 / $54.54 = 11.00%. Add the 5.0% growth to get 16.00%. The $6.00 is already next year's dividend, so don't grow it.
+Formula: r = (D1 / P0) + g
+r = (6.00 / 54.54) + 0.05 = 16.00%
+Why the other choices are wrong: A (16.55%) grows the $6.00 dividend by 5% first, but it is already next year's dividend. C (11.00%) stops after the dividend yield and forgets to add the 5% growth.
+
+19. KLM's most recent dividend was $1.65 per share, and the stock is selling today in the market for $42. The dividend is expected to grow at a rate of 3.2% per year for the foreseeable future. If the return is 7.5% on investments with comparable risk, should you purchase the stock?
+A. No, because the stock is overpriced $2.40.
+B. No, because the stock is overpriced $3.63.
+C. Yes, because the stock is underpriced $2.40.
+D. Yes, because the stock is underpriced $3.63.
+
+Correct answer: A
+Key idea: Find what the stock is worth, then compare it to the price. Worth less than the price means overpriced, so don't buy. The formula needs next year's dividend, so grow the $1.65 first: $1.65 x 1.032.
+D1 = 1.65(1.032) = $1.7028
+Value of the stock to you (intrinsic value) = D1/(r-g) = 1.7028/(0.075-0.032) = $39.60
+The stock is worth $39.60 to you, but it costs $42. You would pay $42 - $39.60 = $2.40 too much, so it is overpriced. Don't buy it.
+Why the other choices are wrong: B ($3.63) puts $1.65 into the formula without growing it first. C and D get the decision backwards: the stock is worth less than its price, so it is overpriced, not underpriced.
+
+20. In corporate bankruptcy, claimants are paid in which of the following orders?
+A. Debt holders first, common stockholders next, and preferred stockholders last.
+B. Debt holders first, preferred stockholders next, and common stockholders last.
+C. Preferred stockholders first, common stockholders next, and debt holders last.
+D. Common stockholders first, debt holders next, and preferred stockholders last.
+
+Correct answer: B
+Key idea: Think of a line to get paid. Lenders (debt holders) go first, preferred stockholders next, and common stockholders last. The safer the claim, the earlier it gets paid.

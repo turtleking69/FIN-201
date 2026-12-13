@@ -1,0 +1,365 @@
+FIN 201 -- TEST 3 -- FALL 2026 -- Holmes
+Please do not write on this exam. A formula sheet is provided at the end of the exam.
+
+1. By definition, the change in a firm's cash balance must equal:
+A. Cash flow from financing less the change in gross fixed assets.
+B. Cash flow from investing minus the change in total assets.
+C. Cash flow from operations, plus cash flow from investing, plus cash flow from financing.
+D. Cash flow from operations plus the change in total assets.
+
+2. A firm had retained earnings of $180 million last year. This year's net income was $96 million, and the firm paid $41 million in dividends. What is this year's retained earnings balance?
+A. $221 million
+B. $235 million
+C. $276 million
+D. $139 million
+
+3. The 20X3 financial statements for Kestrel Inc. report retained earnings of $12 million and cash of $25 million. During 20X3 the firm paid a cash dividend of $4 million. Other things constant, if Kestrel had NOT paid the dividend, its:
+A. Retained earnings would be $16 million and cash would be $29 million.
+B. Retained earnings would be $12 million and cash would be $29 million.
+C. Retained earnings would be $16 million and cash would be $25 million.
+D. Retained earnings would be $8 million and cash would be $21 million.
+
+4. A company has total current assets of $185 million, net fixed assets of $240 million, and total owners' equity of $160 million. What are the company's total liabilities?
+A. $425 million
+B. $80 million
+C. $585 million
+D. $265 million
+
+5. A firm has $40 million in cash, $70 million in accounts receivable, $50 million in inventories, $60 million in accounts payable, and $150 million in gross fixed assets this year. Accumulated depreciation was $20 million last year, and depreciation expense this year was $8 million. No assets were sold during the year. What is the firm's total assets balance?
+A. $290 million
+B. $282 million
+C. $310 million
+D. $342 million
+
+6. If a firm pays cash dividends to its shareholders, the dividends should be recorded:
+A. Under cash flow from investing.
+B. Under cash flow from operations.
+C. Under cash flow from financing.
+D. Nowhere in the statement of cash flows.
+
+7. Depreciation expense is:
+A. Listed on the income statement and is a non-cash expense that provides the firm a tax benefit.
+B. Listed on the balance sheet and represents actual cash the firm spent in its operations.
+C. Listed on the income statement and represents actual cash the firm spent in its operations.
+D. Listed on the balance sheet and is the sum of all depreciation on the firm's assets over the years.
+
+8. This year, a firm's inventories increased by $300,000 and its accounts payable increased by $120,000. Holding everything else constant, what is the combined effect of these two changes on cash flow from operations (CFO)?
+A. I’m sick of accounting, but please count this question correct anyway
+B. I don’t care about my grade so count this question wrong
+C. Please give my points on this question to someone in need
+D. These answers are kinda weird so do whatever you want
+
+9. Inventories are often listed at the end of the current assets section of the balance sheet because:
+A. Firms are expected to pay suppliers for inventories first.
+B. Inventories are often the least liquid of the current assets.
+C. Inventories usually have the highest dollar value of the current assets.
+D. Current assets are listed in alphabetical order.
+Use the following information to answer Questions 10–12.
+Datac Inc. and its industry have the following ratios:
+
+Ratio | Industry | Datac Inc.
+Gross Margin | 13.72% | 11.79%
+Operating Margin | 6.01% | 5.01%
+Net Margin | 4.51% | 3.00%
+ROE | 13.8% | 15.7%
+Equity Multiplier | 2.78 | 8.05
+Times Interest Earned | 5.07 | 8.60
+AR Turnover | 5.75 | 2.68
+Inventory Turnover | 8.37 | 11.05
+Quick Ratio | 0.33 | 1.07
+Current Ratio | 0.51 | 1.20
+Total Asset Turnover | 1.10 | 0.65
+
+
+10. Based on the ratios in the table, the primary reason Datac's operating margin is below the industry average is that Datac has:
+A. Higher operating expenses relative to sales.
+B. Higher interest expense relative to sales.
+C. Higher production costs (COGS) relative to sales.
+D. Lower total asset turnover.
+
+11. Which of the following statements about Datac's liquidity is most accurate?
+A. Datac is more liquid than the industry based on both its current and quick ratios.
+B. Datac is less liquid than the industry based on both its current and quick ratios.
+C. Datac's higher quick ratio is due to holding more inventory than the industry.
+D. Datac's current ratio is higher than the industry's, but its quick ratio is lower.
+
+12. Using the DuPont relationships, Datac's return on assets (ROA) compared with the industry's ROA is closest to:
+A. 1.95% vs. 4.96%
+B. 3.00% vs. 4.51%
+C. 15.7% vs. 13.8%
+D. 24.15% vs. 12.54%
+
+13. Pine Co. has a net margin of 8%, sales of $15 million, and total assets of $10 million. The industry average ROE is 0.36. What equity multiplier must the firm have to match the industry ROE?
+A. 50.0%
+B. 6.7
+C. 3
+D. 75.0%
+
+14. A firm collects its accounts receivable in 30 days on average, has $150 million in accounts receivable, and 75% of its total sales are credit sales. What are the firm's total sales? Assume 1 year = 360 days.
+A. $1,800 million
+B. $1,350 million
+C. $4,500 million
+D. $2,400 million
+
+15. Your firm has sales of $5,000,000 and a gross margin of 40%. The industry average gross margin is 45%. To match the industry, what should the firm's cost of goods sold be?
+A. $3,000,000
+B. $2,250,000
+C. $2,750,000
+D. $2,000,000
+
+16. Which of the following transactions does NOT change a firm's quick ratio?
+A. Collecting accounts receivable in cash.
+B. Purchasing inventory with cash.
+C. Issuing long-term debt for cash.
+D. Selling inventory for cash.
+
+17. Firm X has a higher debt ratio than its competitor, Firm Y, but both firms have the same return on equity. Therefore, Firm X:
+A. Must have a higher net profit margin than Firm Y.
+B. Must have a lower equity multiplier than Firm Y.
+C. Must have a lower return on assets than Firm Y.
+D. Must have a higher total asset turnover than Firm Y.
+Use the following information to answer Questions 18–20.
+Big Test Inc. had sales of $100mm last year. Its balance sheet from last year and its projections for next year are shown below. Use the standard assumptions from lecture.
+
+Assets | $mm | Liabilities & Equity | $mm
+Current assets | 20 | Accounts payable | 10
+Fixed assets | 90 | Notes payable | 20
+ |  | Long-term liabilities | 30
+ |  | Common stock | 20
+ |  | Retained earnings | 30
+Total assets | 110 | Total liabilities & equity | 110
+
+
+Next Year's Projections
+Sales growth | 25%
+Increase in fixed assets | $30mm
+Net margin | 6%
+Dividend payout ratio | 30%
+
+
+18. What is the forecast level of total assets for next year?
+A. $137.5mm
+B. $145.0mm
+C. $140.0mm
+D. $120.0mm
+
+19. What is the forecast level of retained earnings for next year?
+A. $32.25mm
+B. $37.50mm
+C. $35.25mm
+D. $34.20mm
+
+20. What is the firm's discretionary financing needed (DFN) for next year?
+A. $27.25mm
+B. $32.50mm
+C. $22.25mm
+D. $28.30mm
+
+21. Harlow Co. projects total assets of $50 million next year. Before raising any new funds, its projected liabilities are $26 million and its projected owners' equity is $20 million, so its DFN is $4 million. If Harlow wants a debt ratio of exactly 55% next year, how much of the DFN must it raise by issuing new common stock? Make sure to look for hints in the provided answers.
+A. $1.5 million
+B. $1.8 million
+C. $4.0 million
+D. $2.5 million (hint: this is the correct answer)
+
+22. A firm is projecting sales growth of 10% next year. Management has publicized these goals: finance 60% of assets with debt; retain 40% of earnings; maintain a net margin of 5%; avoid issuing new equity; keep total asset turnover constant at 1.0. Can the firm meet its stated goals and growth target?
+A. Yes. The sustainable growth rate is 10%.
+B. No. The sustainable growth rate is 5%, which is below the 10% target.
+C. Yes. The sustainable growth rate is 12.5%, which exceeds the 10% target.
+D. No. The sustainable growth rate is 2%, which is below the 10% target.
+
+23. Holding all other things constant, which of the following is most likely to decrease a firm's discretionary financing needed?
+A. An increase in the dividend payout ratio.
+B. An increase in projected sales growth.
+C. A decrease in the net profit margin.
+D. An increase in the retention ratio.
+
+24. Holding all other things constant, which of the following is most likely to increase a firm's sustainable growth rate?
+A. An increase in the dividend payout ratio.
+B. A decrease in total asset turnover.
+C. An increase in the debt ratio.
+D. A decrease in the net profit margin.
+
+25. You projected Canyon Corp.'s balance sheet as follows: current assets $400,000; fixed assets $300,000; accounts payable $120,000; notes payable $130,000; long-term debt $150,000; owners' equity $200,000. What is the firm’s DFN?
+A. $100,000
+B. $50,000
+C. $200,000
+D. $150,000
+
+FIN 201 -- TEST 3 -- FORMULA SHEET
+Notation: ^ denotes a power, _ indicates a subscript, and sum(i=1..n, expression) adds the expression over the indicated range.
+
+Chapter 3
+Current Ratio = Current Assets / Current Liabilities
+Quick Ratio = (Current Assets − Inventory) / Current Liabilities
+Average Collection Period = Accounts Receivable / (Daily Credit Sales)
+Accounts Receivable Turnover = Credit Sales / Accounts Receivable
+Inventory Turnover = COGS / Inventory
+Total Asset Turnover = Sales / Total Assets
+Fixed Asset Turnover = Sales / Fixed Assets
+OIROI = Operating Income / Total Assets
+Times Interest Earned = EBIT / Interest Expense
+Debt Ratio = Total Debt / Total Assets
+Return on Assets = Net Income / Total Assets
+Return on Equity = Net Income / Total Equity = Net Margin × Tot. Asset Turnover × Leverage Multiplier
+Gross Margin = Gross Profit / Sales
+Operating Margin = EBIT / Sales
+Net Margin = Net Income / Sales
+Leverage (Equity) Multiplier = Total Assets / Total Equity
+Free Cash Flow to Firm = EBIT − Tax Expense + Depreciation − CapEx − Increase in NWC
+Free Cash Flow to Equity = NI + Depreciation − CapEx − Increase in NWC + Increase in LTD
+Net Working Capital = Current Assets − Current Liabilities
+Costly Capital = All interest-bearing Debt + Total Equity
+Economic Value Added = NOPAT − WACC × Costly Capital
+Return on Invested Capital = NOPAT / Costly Capital
+Net Operating Profit After Tax = EBIT × (1 − t)
+  t = tax rate
+
+Chapter 4
+New Retained Earnings = Old RE + Net Income − Dividends = Old RE + Proj. Sales × Net Margin × (1 − Payout Ratio)
+Earnings Per Share = Net Income / # of Shares Outstanding
+Dividends Per Share = Dividends / # of Shares Outstanding
+Discretionary Financing Needed = Proj. Total Assets − (Proj. Total Liabilities + Proj. Total Equity)
+Sustainable Growth Rate = ROE × (1 − Payout Ratio)
+Payout Ratio = Dividends / Net Income
+Retention Ratio (aka Plowback) = 1 − Payout Ratio
+
+Chapter 5
+Future Value – Lump Sum = PV × (1 + i)^n
+  n = # of compounding periods
+Future Value – Ordinary Annuity = PMT × [(1 + i)^n − 1] / i
+  i = interest
+Present Value – Lump Sum = FV / (1 + i)^n
+Present Value – Ordinary Annuity = PMT × [1 − 1/(1 + i)^n] / i
+PV of a Perpetuity = PMT / i
+Effective Yield = (1 + i/m)^m − 1
+  m = # of compounding per year
+
+Chapter 7
+Preferred Stock Valuation = D / k_PS
+  k_PS = Cost of Preferred Stock
+Gordon Growth Model = D_1 / (k_CS − g)
+  k_CS = Cost of Common Stock
+
+Chapter 8
+Annualized Return = [(P_1 − P_0 + CFs) / P_0] × (360 / Holding Period)
+Expected Return w/ Probability and Return = sum(i=1..n, p_i × R_i) = p_1 × R_1 + p_2 × R_2 + p_3 × R_3 + … + p_n × R_n
+  p_i = Probability of ith Condition; R_i = Return of ith Condition
+Expected Return w/ n-size sample = sum(i=1..n, R_i) / n = (R_1 + R_2 + R_3 + … + R_n) / n
+Standard Deviation w/ Probability and Return = √[sum(i=1..n, (R_i − R_mean)^2 × P_i)] = √[(R_1 − R_mean)^2 × P_1 + (R_2 − R_mean)^2 × P_2 + … + (R_n − R_mean)^2 × P_n]
+Standard Deviation w/ n-size sample = √[sum(i=1..n, (R_i − R_mean)^2) / (n − 1)] = √{[(R_1 − R_mean)^2 + (R_2 − R_mean)^2 + … + (R_n − R_mean)^2] / (n − 1)}
+  R_mean = expected return
+Capital Asset Pricing Model = R_i = R_rf + β(R_m − R_rf)
+
+Chapter 9
+Weighted Average Cost of Capital = WACC = (C/V)k_cs + (P/V)k_ps + (D/V)k_d(1 − t)
+  C = market value of common stock, P = market value of preferred stock, D = market value of debt, V = C + P + D, k_cs = cost of common stock, k_ps = cost of preferred stock, k_d = cost of debt, t = tax rate
+After-Tax Cost of Debt = k_d × (1 − t)
+  k_d = before-tax cost of debt, t = tax rate
+Cost of New Preferred Stock = D / (P − F)
+  D = annual dividend, P = price per share, F = flotation cost per share
+Cost of New Common Stock = D_1 / [P_0 × (1 − f)] + g
+  f = flotation cost as a % of price, g = constant growth rate
+
+Chapter 10
+Degree of Operating Leverage = % change in EBIT / % change in Sales = (Sales − VC) / EBIT
+  VC = Variable cost
+Degree of Financial Leverage = % change in EPS / % change in EBIT = EBIT / (EBIT − Interest Exp)
+Degree of Combined Leverage = % change in EPS / % change in Sales = (Sales − VC) / (EBIT − Interest Exp)
+Breakeven = Total Fixed Costs / $ Unit Contribution Margin
+
+Chapter 11
+Net Present Value = NPV = sum(t=1..T, CF_t / (1 + k)^t) − IO
+  IO = Initial outlay; CF_t = Cash Flow at time t
+Profitability Index = PI = [sum(t=1..T, CF_t / (1 + k)^t)] / IO
+  k = Discount rate
+Internal Rate of Return = IO = sum(t=1..T, CF_t / (1 + IRR)^t)
+Breakeven = Total Fixed Costs / $ Unit Contribution Margin
+
+Chapter 12
+Straight Line Depreciation = (Depreciable Assets − Salvage Value) / Life
+
+Chapter 13
+Value of the Firm = sum(t=1..T, FCFF_t / (1 + WACC)^t)
+  t = time
+Value of the Firm – Constant Growth = FCFF_1 / (WACC − g), where FCFF_1 = FCFF_0 × (1 + g)
+  g = constant growth rate
+Value of the Equity of the Firm = sum(t=1..T, FCFE_t / (1 + k_e)^t)
+  k_e = Cost of equity
+
+FIN 201 -- TEST 3 -- ANSWER KEY
+1-C   2-B   3-A   4-D   5-B   6-C   7-A   8-any   9-B   10-C   11-A   12-A   13-C   14-D   15-C   16-A   17-C   18-B   19-C   20-A   21-any   22-B   23-D   24-C   25-A
+
+1. C
+Every change in cash is classified as operating, investing, or financing, so ΔCash = CFO + CFI + CFF.
+
+2. B
+RE = beginning RE + net income − dividends = 180 + 96 − 41 = $235 million.
+
+3. A
+A cash dividend reduces both retained earnings and cash by the dividend amount. Without it, RE = 12 + 4 = $16 million and cash = 25 + 4 = $29 million.
+
+4. D
+Total assets = 185 + 240 = $425 million. Liabilities = Assets − Equity = 425 − 160 = $265 million.
+
+5. B
+Accumulated depreciation this year = 20 + 8 = $28 million, so net fixed assets = 150 − 28 = $122 million. Total assets = 40 + 70 + 50 + 122 = $282 million. Accounts payable is a liability and is excluded.
+
+6. C
+Dividends are a payment to the firm's owners, so they are a financing cash flow.
+
+7. A
+Depreciation is a non-cash income statement expense that reduces taxable income. The cumulative amount (accumulated depreciation) is what appears on the balance sheet.
+
+8. Any
+An increase in inventory uses cash (−$300,000); an increase in accounts payable is a source of cash (+$120,000). Net effect = −$180,000.
+
+9. B
+Current assets are listed in order of liquidity. Inventory must be sold and then collected before it becomes cash, so it is usually the least liquid.
+
+10. C
+Stretch question. Datac's gross margin is 1.93 points below the industry, but its operating margin is only 1.00 point below. Operating expenses as a percent of sales are lower for Datac (6.78% vs. 7.71%), so the shortfall comes from higher COGS. Interest and asset turnover do not affect operating margin.
+
+11. A
+Datac's current ratio (1.20 vs. 0.51) and quick ratio (1.07 vs. 0.33) are both higher. Inventory is excluded from the quick ratio, so it cannot explain the higher quick ratio.
+
+12. A
+ROA = net margin × total asset turnover. Datac: 3.00% × 0.65 = 1.95%. Industry: 4.51% × 1.10 = 4.96%. Datac's higher ROE comes from leverage, not asset returns.
+
+13. C
+ROA = net margin × total asset turnover = 0.08 × (15 / 10) = 0.12. To reach an ROE of 0.36, the equity multiplier must be 0.36 / 0.12 = 3. Any lower debt ratio gives a lower ROE.
+
+14. D
+AR turnover = 360 / 30 = 12. Credit sales = 12 × 150 = $1,800 million. Total sales = 1,800 / 0.75 = $2,400 million.
+
+15. C
+A 45% gross margin means COGS = 55% of sales = 0.55 × 5,000,000 = $2,750,000.
+
+16. A
+Collecting receivables swaps one quick asset (AR) for another (cash), so the ratio is unchanged. Buying inventory with cash lowers quick assets; issuing long-term debt and selling inventory for cash both raise quick assets.
+
+17. C
+ROE = ROA × equity multiplier. A higher debt ratio means a higher equity multiplier, so with equal ROE, Firm X's ROA must be lower. It could be lower because of margin, turnover, or both, so neither A nor D must be true.
+
+18. B
+Current assets are spontaneous: 20 × 1.25 = $25mm. Fixed assets = 90 + 30 = $120mm. Total assets = $145mm.
+
+19. C
+Sales = $125mm. Net income = 125 × 6% = $7.5mm. Addition to RE = 7.5 × 0.70 = $5.25mm. RE = 30 + 5.25 = $35.25mm.
+
+20. A
+Financing without DFN: AP 12.5 (spontaneous); notes payable 20, long-term liabilities 30, common stock 20 (unchanged); RE 35.25. Total = 117.75. DFN = 145 − 117.75 = $27.25mm.
+
+21. any
+Stretch question. Target liabilities = 0.55 × 50 = $27.5 million, so new debt = 27.5 − 26 = $1.5 million. The rest of the DFN comes from new stock: 4 − 1.5 = $2.5 million. (Check: equity = 20 + 2.5 = 22.5, which is 45% of 50.) Choice B (4 × 0.45) is the common mistake of splitting only the DFN.
+
+22. B
+Equity multiplier = 1 / (1 − 0.60) = 2.5. ROE = 0.05 × 1.0 × 2.5 = 0.125. g = 0.125 × 0.40 = 5%, below the 10% target.
+
+23. D
+Retaining more earnings raises retained earnings, an internal source of funds, which lowers DFN. Each of the other choices increases DFN.
+
+24. C
+g = net margin × asset turnover × equity multiplier × retention. A higher debt ratio raises the equity multiplier and therefore g. Each of the other choices lowers g.
+
+25. A
+Current assets $400,000 plus fixed assets $300,000 = $700,000 (total financing need). Financing in place = accounts payable of $120,000 plus notes payable $130,000 plus long-term debt $150,000 plus owners' equity $200,000 = $600,000. DFN = total financing need – total financing in place = $700,000 - $600,000 = $100,000.
